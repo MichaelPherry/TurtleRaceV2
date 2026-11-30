@@ -1,25 +1,45 @@
-[gd_scene load_steps=319 format=3 uid="uid://1usxicevamun"]
+[gd_scene load_steps=339 format=3 uid="uid://1usxicevamun"]
 
 [ext_resource type="Script" uid="uid://dukpxyrxhenc5" path="res://ScenesAndScripts/inventory_turtle.gd" id="1_v3plr"]
+[ext_resource type="Texture2D" uid="uid://0exc081f571d" path="res://Art/AlexArt/Items/AngelWings/Active/A Angel Wings0001.png" id="2_jk03v"]
 [ext_resource type="Texture2D" uid="uid://rtsu0j76wnn4" path="res://Art/AlexArt/green_turt/shell/Shell0001.png" id="2_khnfd"]
+[ext_resource type="Texture2D" uid="uid://dd4gqg62o660x" path="res://Art/AlexArt/Items/AngelWings/Active/A Angel Wings0002.png" id="3_hkjqh"]
 [ext_resource type="Texture2D" uid="uid://cdab16dxtobw1" path="res://Art/AlexArt/green_turt/shell/Shell0002.png" id="3_vfv2l"]
 [ext_resource type="Texture2D" uid="uid://xmensifmfoce" path="res://Art/AlexArt/green_turt/shell/Shell0003.png" id="4_ablqi"]
+[ext_resource type="Texture2D" uid="uid://jnm6oanb6xfg" path="res://Art/AlexArt/Items/AngelWings/Active/A Angel Wings0003.png" id="4_eofxj"]
+[ext_resource type="Texture2D" uid="uid://c1clbtpqgr86u" path="res://Art/AlexArt/Items/AngelWings/Active/A Angel Wings0004.png" id="5_7u3fg"]
 [ext_resource type="Texture2D" uid="uid://dmicunbj2jo8r" path="res://Art/AlexArt/green_turt/shell/Shell0004.png" id="5_mufq1"]
 [ext_resource type="Texture2D" uid="uid://22h1camkkumd" path="res://Art/AlexArt/green_turt/shell/Shell0005.png" id="6_pohhf"]
+[ext_resource type="Texture2D" uid="uid://cgjpdkwbnpw5x" path="res://Art/AlexArt/Items/AngelWings/Active/A Angel Wings0005.png" id="6_uewo0"]
 [ext_resource type="Texture2D" uid="uid://t4xhfhu5u0gm" path="res://Art/AlexArt/green_turt/shell/Shell0006.png" id="7_1x7el"]
+[ext_resource type="Texture2D" uid="uid://55q4wo02swn5" path="res://Art/AlexArt/Items/AngelWings/Active/A Angel Wings0006.png" id="7_c7bu1"]
+[ext_resource type="Texture2D" uid="uid://25y0e2k504xt" path="res://Art/AlexArt/Items/AngelWings/Active/A Angel Wings0007.png" id="8_0m4eq"]
 [ext_resource type="Texture2D" uid="uid://piv0ckcolihr" path="res://Art/AlexArt/green_turt/shell/Shell0007.png" id="8_s280p"]
 [ext_resource type="Texture2D" uid="uid://clbq2xbwetat1" path="res://Art/AlexArt/green_turt/shell/Shell0008.png" id="9_6bgou"]
+[ext_resource type="Texture2D" uid="uid://bs644dctkinii" path="res://Art/AlexArt/Items/AngelWings/Active/A Angel Wings0008.png" id="9_k0g85"]
+[ext_resource type="Texture2D" uid="uid://bsqoilk5pg5bq" path="res://Art/AlexArt/Items/AngelWings/Active/A Angel Wings0009.png" id="10_4aq41"]
 [ext_resource type="Texture2D" uid="uid://c2iasd70d3arh" path="res://Art/AlexArt/green_turt/shell/Shell0009.png" id="10_k7xxk"]
 [ext_resource type="Texture2D" uid="uid://cidoex1gfwama" path="res://Art/AlexArt/green_turt/shell/Shell0010.png" id="11_j02ov"]
+[ext_resource type="Texture2D" uid="uid://bwmojb4qc7sdm" path="res://Art/AlexArt/Items/AngelWings/Active/A Angel Wings0010.png" id="11_mxo5t"]
+[ext_resource type="Texture2D" uid="uid://c6xqmx5lcg7xu" path="res://Art/AlexArt/Items/AngelWings/Unactive/Angel wings0001.png" id="12_5ukh7"]
 [ext_resource type="Texture2D" uid="uid://dpi4xdildp4xq" path="res://Art/AlexArt/Items/CinderBlocks/Cinder Blocks0001.png" id="12_rujtf"]
+[ext_resource type="Texture2D" uid="uid://djaxq6652165i" path="res://Art/AlexArt/Items/AngelWings/Unactive/Angel wings0002.png" id="13_dldd3"]
 [ext_resource type="Texture2D" uid="uid://b3dgj1t2h3ude" path="res://Art/AlexArt/Items/CinderBlocks/Cinder Blocks0002.png" id="13_piohb"]
+[ext_resource type="Texture2D" uid="uid://7igqhdc3g4x1" path="res://Art/AlexArt/Items/AngelWings/Unactive/Angel wings0003.png" id="14_hjw3g"]
 [ext_resource type="Texture2D" uid="uid://edk86gjwq77m" path="res://Art/AlexArt/Items/CinderBlocks/Cinder Blocks0003.png" id="14_qn5px"]
 [ext_resource type="Texture2D" uid="uid://dykt7nasylir2" path="res://Art/AlexArt/Items/CinderBlocks/Cinder Blocks0004.png" id="15_upedm"]
+[ext_resource type="Texture2D" uid="uid://bvk3bsx4wokom" path="res://Art/AlexArt/Items/AngelWings/Unactive/Angel wings0004.png" id="15_xqg2f"]
 [ext_resource type="Texture2D" uid="uid://6wuo266e4ojh" path="res://Art/AlexArt/Items/CinderBlocks/Cinder Blocks0005.png" id="16_77nk3"]
+[ext_resource type="Texture2D" uid="uid://busv40b42fhnc" path="res://Art/AlexArt/Items/AngelWings/Unactive/Angel wings0005.png" id="16_klrdl"]
 [ext_resource type="Texture2D" uid="uid://ittye04dbi1t" path="res://Art/AlexArt/Items/CinderBlocks/Cinder Blocks0006.png" id="17_7nmkt"]
+[ext_resource type="Texture2D" uid="uid://cbwwe13s61sp7" path="res://Art/AlexArt/Items/AngelWings/Unactive/Angel wings0006.png" id="17_tfj07"]
+[ext_resource type="Texture2D" uid="uid://j2awjfx5wwng" path="res://Art/AlexArt/Items/AngelWings/Unactive/Angel wings0007.png" id="18_2q4d1"]
 [ext_resource type="Texture2D" uid="uid://gjevadjs3iw1" path="res://Art/AlexArt/Items/CinderBlocks/Cinder Blocks0007.png" id="18_fadwl"]
+[ext_resource type="Texture2D" uid="uid://ce47rnwutfgp8" path="res://Art/AlexArt/Items/AngelWings/Unactive/Angel wings0008.png" id="19_an4yh"]
 [ext_resource type="Texture2D" uid="uid://ms0btw2jpjom" path="res://Art/AlexArt/Items/CinderBlocks/Cinder Blocks0008.png" id="19_wky2y"]
+[ext_resource type="Texture2D" uid="uid://bdmjbqrtvycm1" path="res://Art/AlexArt/Items/AngelWings/Unactive/Angel wings0009.png" id="20_a3eif"]
 [ext_resource type="Texture2D" uid="uid://bf42dtin8sajf" path="res://Art/AlexArt/Items/CinderBlocks/Cinder Blocks0009.png" id="20_e0nye"]
+[ext_resource type="Texture2D" uid="uid://citcpugi8u3na" path="res://Art/AlexArt/Items/AngelWings/Unactive/Angel wings0010.png" id="21_6x36l"]
 [ext_resource type="Texture2D" uid="uid://d0gbr6kvyi777" path="res://Art/AlexArt/Items/CinderBlocks/Cinder Blocks0010.png" id="21_adutl"]
 [ext_resource type="Texture2D" uid="uid://broso88v0pdjr" path="res://Art/AlexArt/Items/DressShoes/Dress Shoes0001.png" id="22_2acks"]
 [ext_resource type="Texture2D" uid="uid://cgk34nxb82y3q" path="res://Art/AlexArt/Items/Rollerskates/Roller Skates0001.png" id="22_tk3a2"]
@@ -314,6 +334,76 @@
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_v3plr"]
 animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_jk03v")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_hkjqh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_eofxj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_7u3fg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_uewo0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_c7bu1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_0m4eq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_k0g85")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_4aq41")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_mxo5t")
+}],
+"loop": true,
+"name": &"Active Angel Wings",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("12_5ukh7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_dldd3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_hjw3g")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_xqg2f")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_klrdl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_tfj07")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_2q4d1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_an4yh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_a3eif")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_6x36l")
+}],
+"loop": true,
+"name": &"Angel Wings",
+"speed": 10.0
+}, {
 "frames": [{
 "duration": 1.0,
 "texture": ExtResource("2_khnfd")

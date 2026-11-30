@@ -53,10 +53,15 @@ func local_equip():
 
 				"shell":
 					shell = ItemPassivePool.shell(Inventory.local_turtle[local_id]["items"][body_part])
-					if belly_anim.sprite_frames.has_animation(shell.name):
-						belly_anim.play(shell.name)
-						belly_anim.frame = current_frame
-						belly_anim.pause()
+					if shell.name == "Angel Wings":
+						shell_anim.play(shell.name)
+						shell_anim.frame = current_frame
+						shell_anim.pause()
+					else:
+						if belly_anim.sprite_frames.has_animation(shell.name):
+							belly_anim.play(shell.name)
+							belly_anim.frame = current_frame
+							belly_anim.pause()
 						
 				"legs":
 					legs = ItemPassivePool.legs(Inventory.local_turtle[local_id]["items"][body_part])
@@ -113,37 +118,41 @@ func reset():
 	face = null
 	left_arm = null
 	right_arm = null
-	for body_part in Inventory.appendages:
-		match body_part:
-			"leftArm":
-				leftArm_anim.play("default")
-				leftArm_anim.frame = current_frame
-				leftArm_anim.pause()
+	#"leftArm":
+	leftArm_anim.play("default")
+	leftArm_anim.frame = current_frame
+	leftArm_anim.pause()
 
-			"rightArm":
-				rightArm_anim.play("default")
-				rightArm_anim.frame = current_frame
-				rightArm_anim.pause()
+	#"rightArm":
+	rightArm_anim.play("default")
+	rightArm_anim.frame = current_frame
+	rightArm_anim.pause()
 
-			"head":
-				head_anim.play("default")
-				head_anim.frame = current_frame
-				head_anim.pause()
+	#"head":
+	head_anim.play("default")
+	head_anim.frame = current_frame
+	head_anim.pause()
 
-			"shell":
-				belly_anim.play("default")
-				belly_anim.frame = current_frame
-				belly_anim.pause()
-					
-			"legs":
-				legs_anim.play("default")
-				legs_anim.frame = current_frame
-				legs_anim.pause()
+	#"belly":
+	belly_anim.play("default")
+	belly_anim.frame = current_frame
+	belly_anim.pause()
+	
+	#"shell":
+	shell_anim.play("default")
+	shell_anim.frame = current_frame
+	shell_anim.pause()
+
+	#"legs":
+	legs_anim.play("default")
+	legs_anim.frame = current_frame
+	legs_anim.pause()
+
 
 func hover():
 	current_frame = shell_anim.frame
 	shell_anim.frame = current_frame
-	shell_anim.play("default")
+	#shell_anim.play("default")
 	face_anim.frame = current_frame
 	face_anim.play("default")
 	if legs != null and legs_anim.sprite_frames.has_animation(legs.name):
@@ -152,11 +161,20 @@ func hover():
 	else:
 		legs_anim.frame = current_frame
 		legs_anim.play("default")
-		
-	if shell != null and belly_anim.sprite_frames.has_animation(shell.name):
+	
+	if shell != null and shell.name == "Angel Wings":
+		shell_anim.frame = current_frame
+		shell_anim.play("Angel Wings")
+		belly_anim.frame = current_frame
+		belly_anim.play("default")
+	elif shell != null and belly_anim.sprite_frames.has_animation(shell.name):
+		shell_anim.frame = current_frame
+		shell_anim.play("default")
 		belly_anim.frame = current_frame
 		belly_anim.play(shell.name)
 	else:
+		shell_anim.frame = current_frame
+		shell_anim.play("default")
 		belly_anim.frame = current_frame
 		belly_anim.play("default")
 		

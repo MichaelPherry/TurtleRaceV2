@@ -2,7 +2,7 @@
 
 [ext_resource type="PackedScene" uid="uid://duecw7w3uy2mv" path="res://Passives/Shell/angel_wings.tscn" id="1_4n3hh"]
 [ext_resource type="Script" uid="uid://dvp4uqxmdbnm5" path="res://Passives/passive.gd" id="1_gx51i"]
-[ext_resource type="Texture2D" uid="uid://wvxk1lye7tqv" path="res://Art/TempArt/Coffee Mug 001 16x161.png" id="1_nbhqc"]
+[ext_resource type="Texture2D" uid="uid://t7pnl23ubvk0" path="res://Art/AlexArt/Items/AngelWings/Angel Wings.png" id="1_nbhqc"]
 
 [resource]
 script = ExtResource("1_gx51i")
