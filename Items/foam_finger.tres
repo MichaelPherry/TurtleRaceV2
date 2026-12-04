@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="Item" load_steps=4 format=3 uid="uid://bxci5rfafab5f"]
+
+[ext_resource type="Texture2D" uid="uid://dkwwhjtynryi1" path="res://Art/AlexArt/Items/FoamFinger/Foam Finger.png" id="1_o8u0g"]
+[ext_resource type="Script" uid="uid://cqkhn8ptyrps3" path="res://Items/item.gd" id="1_vbw5p"]
+[ext_resource type="PackedScene" uid="uid://dc8062ron2aou" path="res://Items/foam_finger.tscn" id="2_ca2ep"]
+
+[resource]
+script = ExtResource("1_vbw5p")
+name = "Foam Finger"
+description = "Gives a 2x buff to acceleration and resilience to the player that has the most popular stock. If there is a tie, no player gets any buff."
+price = 10
+body_part = "Arm"
+icon = ExtResource("1_o8u0g")
+cooldown = 0
+item_scene = ExtResource("2_ca2ep")
+ground_trap = false
+active = false
+animation = false
+type = ""
+stay_in_hand = true
+passive = true
+keywords = Array[int]([])
+metadata/_custom_type_script = "uid://cqkhn8ptyrps3"

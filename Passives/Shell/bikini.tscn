@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://cf5qfhxsswpml"]
+
+[ext_resource type="Script" uid="uid://cxqleyect0tdv" path="res://Passives/Shell/bikini.gd" id="1_ud2x0"]
+
+[node name="Bikini" type="Node2D"]
+script = ExtResource("1_ud2x0")

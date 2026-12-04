@@ -56,10 +56,10 @@ func _on_online_pressed() -> void:
 	MusicManager.play_effect("button_click")
 	$SearchTimer.start_search_timer()
 	cancel.visible = true
-	exit_button.visible = true
+	exit_button.visible = false
 	online.visible = false
 	offline.visible = false
-	back_button.visible = false
+	back_button.visible = true
 	
 	NetworkManager.room = await NetworkManager.client.join_or_create("raceLobby", {"player_name": NetworkManager.local_player_name})
 	NetworkManager.on_or_offline = "online"
@@ -70,10 +70,10 @@ func _on_offline_pressed() -> void:
 	MusicManager.play_effect("button_click")
 	$SearchTimer.start_search_timer()
 	cancel.visible = true
-	exit_button.visible = true
+	exit_button.visible = false
 	online.visible = false
 	offline.visible = false
-	back_button.visible = false
+	back_button.visible = true
 	
 	NetworkManager.room = await NetworkManager.client.create("botLobby", {"player_name": NetworkManager.local_player_name})
 	NetworkManager.on_or_offline = "offline"

@@ -3,7 +3,7 @@ extends Node
 var appendages = ["arm", "head", "shell", "legs"]
 var all_buffs = ["ankle_weights", "barbell", "dumbell", "kettlebell", "punching_bag", "resistance_band"]
 var all_items = {
-	"arm": ["fissile_cannon", "bear_trap", "machine_gun", "boomerang", "eel"],
+	"arm": ["fissile_cannon", "bear_trap", "machine_gun", "boomerang", "eel", "foam_finger"],
 	"head": ["propreller", "bunny_ears", "dunce_hat", "m1_helmet", "kings_crown", "halo", "cyborg_eye", "hairline"],
 	"shell": ["ammo_belt", "battery", "streaker_leaf", "suit", "angel_wings"],
 	"legs": ["rollerskates", "cinderblocks", "rocketboots", "dress_shoes"]
@@ -13,7 +13,7 @@ var mud = ["propreller", "kings_crown", "cinderblocks", "rocketboots"]
 var pond = ["suit", "ammo_belt", "dunce_hat", "machine_gun", "roller_skates"]
 var river = ["m1_helmet", "fissible_cannon", "angel_wings", "bunny_ears"]
 var sea = ["halo", "bear_trap", "streaker_leaf"]
-var deep_sea = ["cyborg_eye"]
+var ocean = ["cyborg_eye"]
 
 var total_pool
 
@@ -34,6 +34,8 @@ func arm(item):
 			return load("res://Items/boomerang.tres")
 		"eel":
 			return load("res://Items/eel.tres")
+		"foam_finger":
+			return load("res://Items/foam_finger.tres")
 
 func head(item):
 	match item:

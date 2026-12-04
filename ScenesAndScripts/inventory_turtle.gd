@@ -19,10 +19,18 @@ var face = null
 var left_arm = null
 var right_arm = null
 var current_frame = 0
-
+var animated_list
+var self_color
 var local_id = NetworkManager.sessionID
+var server_local_id
 
 func _ready():
+	animated_list = [shell_anim, legs_anim, belly_anim, head_anim, face_anim, leftArm_anim, rightArm_anim]
+	for sprite in animated_list:
+		if sprite.material != null:
+			sprite.material = sprite.material.duplicate()
+	if len(Inventory.id_name_list) > 0:
+		server_local_id = Inventory.sid_finder(Inventory.local_turtle[local_id]["name"])
 	local_equip()
 
 func local_equip():
@@ -69,6 +77,9 @@ func local_equip():
 						legs_anim.play(legs.name)
 						legs_anim.frame = current_frame
 						legs_anim.pause()
+	if len(Inventory.id_name_list) > 0:
+		self_color = Color(Inventory.color_finder(server_local_id))
+		set_player_color()
 
 func equip(id):
 	reset()
@@ -98,10 +109,15 @@ func equip(id):
 
 				"shell":
 					shell = ItemPassivePool.shell(Inventory.server_turtles[id]["items"][body_part])
-					if belly_anim.sprite_frames.has_animation(shell.name):
-						belly_anim.play(shell.name)
-						belly_anim.frame = current_frame
-						belly_anim.pause()
+					if shell.name == "Angel Wings":
+						shell_anim.play(shell.name)
+						shell_anim.frame = current_frame
+						shell_anim.pause()
+					else:
+						if belly_anim.sprite_frames.has_animation(shell.name):
+							belly_anim.play(shell.name)
+							belly_anim.frame = current_frame
+							belly_anim.pause()
 						
 				"legs":
 					legs = ItemPassivePool.legs(Inventory.server_turtles[id]["items"][body_part])
@@ -109,6 +125,8 @@ func equip(id):
 						legs_anim.play(legs.name)
 						legs_anim.frame = current_frame
 						legs_anim.pause()
+	self_color = Color(Inventory.color_finder(id))
+	set_player_color()
 
 func reset():
 	shell = null
@@ -208,3 +226,10 @@ func unhover():
 	leftArm_anim.pause()
 	rightArm_anim.pause()
 	current_frame = shell_anim.frame
+
+func set_player_color():
+	for sprite in animated_list:
+		var new_material = ShaderMaterial.new()
+		new_material.shader = load("res://Art/color_switch.gdshader")
+		sprite.material = new_material
+		sprite.material.set_shader_parameter("player_color", self_color)

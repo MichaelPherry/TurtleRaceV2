@@ -1,10 +1,11 @@
-[gd_scene load_steps=342 format=3 uid="uid://csjw8kp18folb"]
+[gd_scene load_steps=370 format=3 uid="uid://csjw8kp18folb"]
 
 [ext_resource type="Script" uid="uid://cvj77qbfyswks" path="res://ScenesAndScripts/turtle.gd" id="1_fhre7"]
 [ext_resource type="Texture2D" uid="uid://c2un4qtctk4ec" path="res://Art/AlexArt/Shadow0011.png" id="2_cyk58"]
 [ext_resource type="Texture2D" uid="uid://rtsu0j76wnn4" path="res://Art/AlexArt/green_turt/shell/Shell0001.png" id="2_ljy2c"]
 [ext_resource type="Texture2D" uid="uid://0exc081f571d" path="res://Art/AlexArt/Items/AngelWings/Active/A Angel Wings0001.png" id="3_blvdf"]
 [ext_resource type="Texture2D" uid="uid://cdab16dxtobw1" path="res://Art/AlexArt/green_turt/shell/Shell0002.png" id="3_wlv6k"]
+[ext_resource type="Shader" uid="uid://dth3loog850eb" path="res://Art/color_switch.gdshader" id="3_wxdxp"]
 [ext_resource type="Texture2D" uid="uid://xmensifmfoce" path="res://Art/AlexArt/green_turt/shell/Shell0003.png" id="4_7gqyw"]
 [ext_resource type="Texture2D" uid="uid://dd4gqg62o660x" path="res://Art/AlexArt/Items/AngelWings/Active/A Angel Wings0002.png" id="4_dsq8k"]
 [ext_resource type="Texture2D" uid="uid://jnm6oanb6xfg" path="res://Art/AlexArt/Items/AngelWings/Active/A Angel Wings0003.png" id="5_re3jx"]
@@ -323,20 +324,47 @@
 [ext_resource type="Texture2D" uid="uid://7lndxkjuiv75" path="res://Art/AlexArt/Items/MachineGun/Machine Gun Right Arm0008.png" id="241_iehqb"]
 [ext_resource type="Texture2D" uid="uid://dfvn53ovyfqlv" path="res://Art/AlexArt/Items/MachineGun/Machine Gun Right Arm0009.png" id="242_qi5uf"]
 [ext_resource type="Texture2D" uid="uid://b3rhnavv017g2" path="res://Art/AlexArt/Items/MachineGun/Machine Gun Right Arm0010.png" id="243_ecalp"]
+[ext_resource type="Texture2D" uid="uid://c77nhkme00sox" path="res://Art/AlexArt/Items/FoamFinger/L Foam Finger0001.png" id="264_ijhy2"]
 [ext_resource type="Texture2D" uid="uid://bv045bv6d4fdg" path="res://Art/AlexArt/Items/Eel/Eel Right Arm0001.png" id="264_m4vvc"]
 [ext_resource type="Texture2D" uid="uid://bpfqvxghain45" path="res://Art/AlexArt/Items/Eel/Eel Right Arm0002.png" id="265_mjg7u"]
+[ext_resource type="Texture2D" uid="uid://18ayridl6ert" path="res://Art/AlexArt/Items/FoamFinger/L Foam Finger0002.png" id="265_wxdxp"]
+[ext_resource type="Texture2D" uid="uid://b6etcfqear364" path="res://Art/AlexArt/Items/FoamFinger/L Foam Finger0003.png" id="266_hmldi"]
 [ext_resource type="Texture2D" uid="uid://ckgnqxdmib6q8" path="res://Art/AlexArt/Items/Eel/Eel Right Arm0003.png" id="266_qknk2"]
 [ext_resource type="Texture2D" uid="uid://lq64imftn88i" path="res://Art/AlexArt/Items/Eel/Eel Right Arm0004.png" id="267_44x0l"]
+[ext_resource type="Texture2D" uid="uid://c81cie5yf552u" path="res://Art/AlexArt/Items/FoamFinger/L Foam Finger0004.png" id="267_oims1"]
+[ext_resource type="Texture2D" uid="uid://dmbqsssh1bdhf" path="res://Art/AlexArt/Items/FoamFinger/L Foam Finger0005.png" id="268_tatl6"]
 [ext_resource type="Texture2D" uid="uid://273jtugpuxxx" path="res://Art/AlexArt/Items/Eel/Eel Right Arm0005.png" id="268_yppdp"]
+[ext_resource type="Texture2D" uid="uid://bk0awb7gqq54n" path="res://Art/AlexArt/Items/FoamFinger/L Foam Finger0006.png" id="269_3uo4m"]
 [ext_resource type="Texture2D" uid="uid://dsbnvhkv26ng" path="res://Art/AlexArt/Items/Eel/Eel Right Arm0006.png" id="269_u7h02"]
+[ext_resource type="Texture2D" uid="uid://b8buqj0cn5fx6" path="res://Art/AlexArt/Items/FoamFinger/L Foam Finger0007.png" id="270_xgm0f"]
 [ext_resource type="Texture2D" uid="uid://d13aegensnko1" path="res://Art/AlexArt/Items/Eel/Eel Right Arm0007.png" id="270_y4nv4"]
 [ext_resource type="Texture2D" uid="uid://bfnkw4j1mgk5f" path="res://Art/AlexArt/Items/Eel/Eel Right Arm0008.png" id="271_4lkqa"]
+[ext_resource type="Texture2D" uid="uid://cfci60o0dc77w" path="res://Art/AlexArt/Items/FoamFinger/L Foam Finger0008.png" id="271_yw5jp"]
 [ext_resource type="Texture2D" uid="uid://dqcee4ev6grki" path="res://Art/AlexArt/Items/Eel/Eel Right Arm0009.png" id="272_07anj"]
+[ext_resource type="Texture2D" uid="uid://bj2lv66xhe4vy" path="res://Art/AlexArt/Items/FoamFinger/L Foam Finger0009.png" id="272_wsa48"]
+[ext_resource type="Texture2D" uid="uid://drplnhfbx4fgi" path="res://Art/AlexArt/Items/FoamFinger/L Foam Finger0010.png" id="273_okw8j"]
 [ext_resource type="Texture2D" uid="uid://3catuh5op6y0" path="res://Art/AlexArt/Items/Eel/Eel Right Arm0010.png" id="273_rie2n"]
+[ext_resource type="Texture2D" uid="uid://06cknnjhgkar" path="res://Art/AlexArt/Items/FoamFinger/R Foam Finger0001.png" id="324_tpkpn"]
+[ext_resource type="Texture2D" uid="uid://brus60vrwi1ym" path="res://Art/AlexArt/Items/FoamFinger/R Foam Finger0002.png" id="325_a4d7u"]
+[ext_resource type="Texture2D" uid="uid://f6tgugk5535b" path="res://Art/AlexArt/Items/FoamFinger/R Foam Finger0003.png" id="326_u4v43"]
+[ext_resource type="Texture2D" uid="uid://ei4pbfaqv7tr" path="res://Art/AlexArt/Items/FoamFinger/R Foam Finger0004.png" id="327_0kheo"]
+[ext_resource type="Texture2D" uid="uid://cv0c0vj78xa2v" path="res://Art/AlexArt/Items/FoamFinger/R Foam Finger0005.png" id="328_dquvh"]
+[ext_resource type="Texture2D" uid="uid://60bjontlyi4x" path="res://Art/AlexArt/Items/FoamFinger/R Foam Finger0006.png" id="329_ku2p6"]
+[ext_resource type="Texture2D" uid="uid://bry3p78ff4pfn" path="res://Art/AlexArt/Items/FoamFinger/R Foam Finger0007.png" id="330_gpqft"]
+[ext_resource type="Texture2D" uid="uid://c0qalgf2rhfuq" path="res://Art/AlexArt/Items/FoamFinger/R Foam Finger0008.png" id="331_yj141"]
+[ext_resource type="Texture2D" uid="uid://cyukuwp1p5fvf" path="res://Art/AlexArt/Items/FoamFinger/R Foam Finger0009.png" id="332_332g8"]
+[ext_resource type="Texture2D" uid="uid://dg7r2fvq25au5" path="res://Art/AlexArt/Items/FoamFinger/R Foam Finger0010.png" id="333_qt7vo"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_knrj5"]
 radius = 166.0
 height = 538.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_hmldi"]
+shader = ExtResource("3_wxdxp")
+shader_parameter/player_color = Color(1, 0, 0, 1)
+shader_parameter/original_green = Vector3(0, 0.6, 0.2)
+shader_parameter/tolerance = 0.15
+shader_parameter/dark_threshold = 0.35
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_jwvlw"]
 animations = [{
@@ -372,7 +400,7 @@ animations = [{
 "texture": ExtResource("12_0brkf")
 }],
 "loop": true,
-"name": &"Active Angel Wings ",
+"name": &"Active Angel Wings",
 "speed": 10.0
 }, {
 "frames": [{
@@ -445,6 +473,13 @@ animations = [{
 "name": &"default",
 "speed": 10.0
 }]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_oims1"]
+shader = ExtResource("3_wxdxp")
+shader_parameter/player_color = Color(1, 0, 0, 1)
+shader_parameter/original_green = Vector3(0, 0.6, 0.2)
+shader_parameter/tolerance = 0.15
+shader_parameter/dark_threshold = 0.35
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_thiku"]
 animations = [{
@@ -623,6 +658,13 @@ animations = [{
 "name": &"default",
 "speed": 10.0
 }]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_tatl6"]
+shader = ExtResource("3_wxdxp")
+shader_parameter/player_color = Color(1, 0, 0, 1)
+shader_parameter/original_green = Vector3(0, 0.6, 0.2)
+shader_parameter/tolerance = 0.15
+shader_parameter/dark_threshold = 0.35
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_6ivxv"]
 animations = [{
@@ -804,6 +846,13 @@ animations = [{
 "name": &"default",
 "speed": 10.0
 }]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_3uo4m"]
+shader = ExtResource("3_wxdxp")
+shader_parameter/player_color = Color(1, 0, 0, 1)
+shader_parameter/original_green = Vector3(0, 0.6, 0.2)
+shader_parameter/tolerance = 0.15
+shader_parameter/dark_threshold = 0.35
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_5fc6w"]
 animations = [{
@@ -1123,6 +1172,13 @@ animations = [{
 "speed": 10.0
 }]
 
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_xgm0f"]
+shader = ExtResource("3_wxdxp")
+shader_parameter/player_color = Color(1, 0, 0, 1)
+shader_parameter/original_green = Vector3(0, 0.6, 0.2)
+shader_parameter/tolerance = 0.15
+shader_parameter/dark_threshold = 0.35
+
 [sub_resource type="SpriteFrames" id="SpriteFrames_mqv1x"]
 animations = [{
 "frames": [{
@@ -1160,6 +1216,13 @@ animations = [{
 "name": &"default",
 "speed": 10.0
 }]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_yw5jp"]
+shader = ExtResource("3_wxdxp")
+shader_parameter/player_color = Color(1, 0, 0, 1)
+shader_parameter/original_green = Vector3(0, 0.6, 0.2)
+shader_parameter/tolerance = 0.15
+shader_parameter/dark_threshold = 0.35
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_2lp8t"]
 animations = [{
@@ -1270,6 +1333,41 @@ animations = [{
 }, {
 "frames": [{
 "duration": 1.0,
+"texture": ExtResource("264_ijhy2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("265_wxdxp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("266_hmldi")
+}, {
+"duration": 1.0,
+"texture": ExtResource("267_oims1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("268_tatl6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("269_3uo4m")
+}, {
+"duration": 1.0,
+"texture": ExtResource("270_xgm0f")
+}, {
+"duration": 1.0,
+"texture": ExtResource("271_yw5jp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("272_wsa48")
+}, {
+"duration": 1.0,
+"texture": ExtResource("273_okw8j")
+}],
+"loop": true,
+"name": &"Foam Finger",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
 "texture": ExtResource("194_o2mqm")
 }, {
 "duration": 1.0,
@@ -1338,6 +1436,13 @@ animations = [{
 "name": &"default",
 "speed": 10.0
 }]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_wsa48"]
+shader = ExtResource("3_wxdxp")
+shader_parameter/player_color = Color(1, 0, 0, 1)
+shader_parameter/original_green = Vector3(0, 0.6, 0.2)
+shader_parameter/tolerance = 0.15
+shader_parameter/dark_threshold = 0.35
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_cv87c"]
 animations = [{
@@ -1448,6 +1553,41 @@ animations = [{
 }, {
 "frames": [{
 "duration": 1.0,
+"texture": ExtResource("324_tpkpn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("325_a4d7u")
+}, {
+"duration": 1.0,
+"texture": ExtResource("326_u4v43")
+}, {
+"duration": 1.0,
+"texture": ExtResource("327_0kheo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("328_dquvh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("329_ku2p6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("330_gpqft")
+}, {
+"duration": 1.0,
+"texture": ExtResource("331_yj141")
+}, {
+"duration": 1.0,
+"texture": ExtResource("332_332g8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("333_qt7vo")
+}],
+"loop": true,
+"name": &"Foam Finger",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
 "texture": ExtResource("234_yjuy6")
 }, {
 "duration": 1.0,
@@ -1534,30 +1674,38 @@ shape = SubResource("CapsuleShape2D_knrj5")
 position = Vector2(0, -250)
 
 [node name="Shell" type="AnimatedSprite2D" parent="Visuals"]
+material = SubResource("ShaderMaterial_hmldi")
 sprite_frames = SubResource("SpriteFrames_jwvlw")
-animation = &"Angel Wings"
+animation = &"Active Angel Wings"
 
 [node name="Legs" type="AnimatedSprite2D" parent="Visuals"]
+material = SubResource("ShaderMaterial_oims1")
 sprite_frames = SubResource("SpriteFrames_thiku")
 animation = &"Dress Shoes"
 
 [node name="Belly" type="AnimatedSprite2D" parent="Visuals"]
+material = SubResource("ShaderMaterial_tatl6")
 sprite_frames = SubResource("SpriteFrames_6ivxv")
+animation = &"Ammo Belt"
 
 [node name="Head" type="AnimatedSprite2D" parent="Visuals"]
+material = SubResource("ShaderMaterial_3uo4m")
 sprite_frames = SubResource("SpriteFrames_5fc6w")
 animation = &"Hairline"
 
 [node name="Face" type="AnimatedSprite2D" parent="Visuals"]
+material = SubResource("ShaderMaterial_xgm0f")
 sprite_frames = SubResource("SpriteFrames_mqv1x")
 
 [node name="LeftArm" type="AnimatedSprite2D" parent="Visuals"]
+material = SubResource("ShaderMaterial_yw5jp")
 sprite_frames = SubResource("SpriteFrames_2lp8t")
-animation = &"Eel"
+animation = &"Foam Finger"
 
 [node name="RightArm" type="AnimatedSprite2D" parent="Visuals"]
+material = SubResource("ShaderMaterial_wsa48")
 sprite_frames = SubResource("SpriteFrames_cv87c")
-animation = &"Eel"
+animation = &"Foam Finger"
 
 [node name="PlayerUI" type="Control" parent="Visuals"]
 layout_mode = 3

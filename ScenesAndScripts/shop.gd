@@ -10,6 +10,8 @@ extends Node2D
 @onready var leftArm_hud = $RaccoonBackground/shopHUD/Inventory/ItemContainer/LeftArmSlot/LeftArm
 @onready var rightArm_hud = $RaccoonBackground/shopHUD/Inventory/ItemContainer/RightArmSlot/RightArm
 @onready var legs_hud = $RaccoonBackground/shopHUD/Inventory/ItemContainer/LegsSlot/Legs
+@onready var roll_cost_label = $Roll_cost
+@onready var inventory_menu = $InventoryPanel
 
 var shop_item_icons = []
 var shop_item1
@@ -45,8 +47,11 @@ func _ready():
 	if Inventory.server_turtles.size() > 0:
 		var self_label = NetworkManager.local_player_name
 		var self_sid = Inventory.sid_finder(self_label)
+		inventory_menu.visible = true
 		if Inventory.server_turtles[self_sid]["results"]["first"] >= Inventory.wins_needed_for_boss:
 			$Boss.visible = true
+	else:
+		inventory_menu.visible = false
 	
 	Inventory.start = false
 	MusicManager.mainmenu.stop()
@@ -88,9 +93,7 @@ func _process(delta):
 
 func item_roll():
 	roll_counter += 1
-	if roll_counter >= 2:
-		$Roll.visible = false
-		
+	roll_cost_label.text = str(roll_cost + roll_counter) + "$ to Roll"
 	#item layout below [appendage, item]
 	Inventory.item_1 = rand_items()
 	Inventory.item_2 = rand_items()
@@ -296,11 +299,11 @@ func _on_roll_pressed() -> void:
 	if done_shopping:
 		return
 
-	if Inventory.local_turtle[NetworkManager.sessionID]["econ"]["gold"] < roll_cost:
+	if Inventory.local_turtle[NetworkManager.sessionID]["econ"]["gold"] < roll_cost + roll_counter:
 		shake_gold()
 		return
 		
-	Inventory.local_turtle[NetworkManager.sessionID]["econ"]["gold"] -= roll_cost
+	Inventory.local_turtle[NetworkManager.sessionID]["econ"]["gold"] -= roll_cost + roll_counter
 	temp_pool = ItemPassivePool.total_pool.duplicate(true)
 	MusicManager.play_effect("button_click")
 	$Gold.text = "Gold: " + str(Inventory.local_turtle[NetworkManager.sessionID]["econ"]["gold"])

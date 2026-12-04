@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://dc8062ron2aou"]
+
+[ext_resource type="Script" uid="uid://diwkdx4ccbrh8" path="res://Items/foam_finger.gd" id="1_djfto"]
+
+[node name="FoamFinger" type="Node2D"]
+script = ExtResource("1_djfto")

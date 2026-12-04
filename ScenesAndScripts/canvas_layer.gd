@@ -4,8 +4,8 @@ extends CanvasLayer
 @onready var countdown_label = $Countdown
 @onready var gametime_label = $Gametime
 
-var race_time_limit = 30
-var race_time_remaining = 30
+var race_time_limit = 60
+var race_time_remaining = 60
 var race_active = false
 
 signal race_ended_by_time

@@ -13,6 +13,7 @@ extends CharacterBody2D
 @onready var rightArm_anim = $Visuals/RightArm
 @onready var stamina_bar = $Visuals/PlayerUI/StaminaBar
 @onready var name_label = $Visuals/PlayerUI/VBoxContainer/NameLabel
+var animated_list
 var stamina_bar_style: StyleBoxFlat
 
 #Turtle items and appendages
@@ -73,9 +74,11 @@ var stun = 0
 #Turtle effects
 var asleep
 var projectile_amt = 1
+var dodge_percent = 0
 
 #Turtle properties
 var id
+var self_color
 var kaput = false
 var name_tag
 var finished = false
@@ -105,6 +108,12 @@ func _ready():
 	stamina_bar.add_theme_stylebox_override("fill", stamina_bar_style)
 	update_stamina_bar()
 	
+	animated_list = [shell_anim, legs_anim, belly_anim, head_anim, face_anim, leftArm_anim, rightArm_anim]
+	for sprite in animated_list:
+		if sprite.material != null:
+			sprite.material = sprite.material.duplicate()
+
+	self_color = Color(self_color)
 	current_speed = 0
 	acceleration = Inventory.server_turtles[id]["base_stats"]["acceleration"]
 	resilience = Inventory.server_turtles[id]["base_stats"]["resilience"]
@@ -118,12 +127,13 @@ func _ready():
 	name_label.text = str(name_tag)
 	name_label.visible = true
 	Inventory.rng_calls += 1
-	equip()
 	sim_position = global_position
 	add_to_group(id)
 	add_to_group("players")
 	add_to_group("racing")
 	add_to_group("not_finished")
+	equip()
+	set_player_color()
 
 	
 func _process(delta):
@@ -136,6 +146,13 @@ func _process(delta):
 	head_anim.frame = current_frame
 	face_anim.frame = current_frame
 	global_position = global_position.lerp(sim_position, 0.25)
+	if Inventory.race_started == true and Inventory.start == true:
+		if shell != null and shell.name == "Angel Wings":
+			if grounded == false and shell_anim.animation != "Active Angel Wings":
+				shell_anim.play("Active Angel Wings")
+			elif grounded == true and shell_anim.animation != "Angel Wings":
+				shell_anim.play("Angel Wings")
+
 
 func tick(current_tick, tick_rate):
 	if Inventory.race_started == false or Inventory.start == false:
@@ -206,9 +223,14 @@ func equip():
 						shell_instance = shell.passive_scene.instantiate()
 						shell_instance.user = self
 						shell_instance.visible = false
-						belly_anim.add_child(shell_instance)
-						if belly_anim.sprite_frames.has_animation(shell.name):
-							belly_anim.play(shell.name)
+						if shell.name == "Angel Wings":
+							shell_anim.add_child(shell_instance)
+							if shell_anim.sprite_frames.has_animation(shell.name):
+								shell_anim.play(shell.name)
+						else:
+							belly_anim.add_child(shell_instance)
+							if belly_anim.sprite_frames.has_animation(shell.name):
+								belly_anim.play(shell.name)
 							
 				"legs":
 					if legs_instance == null:
@@ -253,11 +275,13 @@ func equip():
 							rightArm_anim.play(right_arm.name)
 
 func left_arm_item(user, target, scene):
+	if left_arm.passive == true:
+		return
 	if left_arm.stay_in_hand == true:
 		left_arm_instance.use_item(target)
 	else:
 		var instance = scene.instantiate()
-		instance.target = target
+		instance.target = target[0]
 		instance.user = user
 		instance.global_position = user.global_position + Vector2(0, height)
 		if instance.ground_trap == true:
@@ -265,11 +289,13 @@ func left_arm_item(user, target, scene):
 		get_tree().current_scene.add_child(instance)
 	
 func right_arm_item(user, target, scene):
+	if right_arm.passive == true:
+		return
 	if right_arm.stay_in_hand == true:
 		right_arm_instance.use_item(target)
 	else:
 		var instance = scene.instantiate()
-		instance.target = target
+		instance.target = target[0]
 		instance.user = user
 		instance.global_position = user.global_position + Vector2(0, height)
 		if instance.ground_trap == true:
@@ -279,6 +305,13 @@ func right_arm_item(user, target, scene):
 func invin_frames(stamina_damage = 0, projectile_keywords = null):
 	if stamina_broken:
 		return
+
+	Inventory.rng_calls += 1
+	var missed_range = rng.randi_range(0, 100)
+	if missed_range < dodge_percent:
+		miss_label(Vector2(randf_range(-150, 150), randf_range(-200, -170)))
+		return
+
 	invincible = true
 	hit = true
 	var temp_effects = turtle_effects.duplicate()
@@ -287,6 +320,8 @@ func invin_frames(stamina_damage = 0, projectile_keywords = null):
 		projectile_keywords.append_array(temp_effects)
 	elif temp_effects.size() > 0:
 		projectile_keywords = temp_effects
+	
+	
 	
 	if projectile_keywords != null:
 		#var unique_projectile_keywords = Inventory.dupe_remover(projectile_keywords)
@@ -398,3 +433,26 @@ func go_asleep(how_long, appendage = null):
 	await Inventory.wait_ticks(self, how_long)
 	kaput = false
 	asleep = false
+
+func miss_label(offset):
+	var miss_label = Label.new()
+	miss_label.text = "MISS"
+	miss_label.add_theme_font_size_override("font_size", 120)
+	miss_label.position = Vector2.ZERO
+	add_child(miss_label)
+
+	var angle = randf_range(PI, TAU)
+	var direction = Vector2.from_angle(angle)
+
+	var tween = create_tween()
+	tween.set_parallel(true)
+	tween.tween_property(miss_label, "position", direction * 400, 0.7)
+	tween.tween_property(miss_label, "modulate:a", 0.0, 0.7)
+	tween.chain().tween_callback(miss_label.queue_free)
+
+func set_player_color():
+	for sprite in animated_list:
+		var new_material = ShaderMaterial.new()
+		new_material.shader = load("res://Art/color_switch.gdshader")
+		sprite.material = new_material
+		sprite.material.set_shader_parameter("player_color", self_color)

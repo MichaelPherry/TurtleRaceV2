@@ -8,6 +8,7 @@
 script = ExtResource("1_ed48e")
 name = "mystery_item"
 description = ""
+price = 0
 body_part = ""
 icon = ExtResource("1_64gxr")
 cooldown = 3
@@ -16,4 +17,6 @@ ground_trap = false
 active = false
 animation = false
 type = ""
+stay_in_hand = false
+keywords = Array[int]([])
 metadata/_custom_type_script = "uid://cqkhn8ptyrps3"

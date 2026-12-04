@@ -73,9 +73,11 @@ func _on_message_received(type, message):
 	elif type == "id_list":
 		Inventory.id_list = message
 		Inventory.id_instrument_list = []
+		Inventory.id_color = []
 		var counter = 0
 		for id in message:
 			Inventory.id_instrument_list.append([id, Inventory.instruments[counter]])
+			Inventory.id_color.append([id, Inventory.colors[counter]])
 			counter += 1
 	elif type == "id_with_name":
 		Inventory.id_name_list = message

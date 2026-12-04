@@ -20,6 +20,7 @@ func _on_button_button_down() -> void:
 		Inventory.race_started = false
 		get_node("AnimationPlayer").play("TransOut")
 		await get_tree().create_timer(1.0).timeout
+		Inventory.round_counter += 1
 		while Inventory.round_result_signal == false:
 			pass
 		if Inventory.rounds % 1 == 0:

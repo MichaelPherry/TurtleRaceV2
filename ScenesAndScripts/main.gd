@@ -70,7 +70,7 @@ func _on_finish_line_body_exited(body):
 		body.finish_time = end_time
 		body.remove_from_group("not_finished")
 		body.remove_from_group("racing")
-		race_timer.race_time_remaining -= 5
+		race_timer.race_time_remaining -= 10
 		
 	if get_tree().get_nodes_in_group("not_finished").size() == 1:
 		if race_timer.race_time_remaining > 4:

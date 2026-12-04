@@ -11,6 +11,10 @@ extends Control
 @onready var line2 = $Stock2Line
 @onready var line3 = $Stock3Line
 @onready var line4 = $Stock4Line
+@onready var box1 = $buy_stock1/HBoxContainer/ColorRect
+@onready var box2 = $buy_stock2/HBoxContainer/ColorRect
+@onready var box3 = $buy_stock3/HBoxContainer/ColorRect
+@onready var box4 = $buy_stock4/HBoxContainer/ColorRect
 
 var yaxis_start = -1200
 var yaxis_max = 239
@@ -81,7 +85,16 @@ func _ready():
 	stock3_history = [stock3_value]
 	stock4_value = 4
 	stock4_history = [stock4_value]
-
+	
+	line1.default_color = Inventory.colors[0]
+	line2.default_color = Inventory.colors[1]
+	line3.default_color = Inventory.colors[2]
+	line4.default_color = Inventory.colors[3]
+	box1.color = Inventory.colors[0]
+	box2.color = Inventory.colors[1]
+	box3.color = Inventory.colors[2]
+	box4.color = Inventory.colors[3]
+	
 	line_width_value = 1
 	max_stock_value = 0
 	

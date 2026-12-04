@@ -32,12 +32,23 @@ extends Node
 			#"fourth": 0
 		#}
 #	}
+##007A29
 
+var start_order = {"1": {"1": Vector2(1600,820), "2": Vector2(3600,820), "3": Vector2(5600,820), "4": Vector2(7600,820)},
+					"2": {"2": Vector2(1600,820), "1": Vector2(3600,820), "4": Vector2(5600,820), "3": Vector2(7600,820)},
+					"3": {"2": Vector2(1600,820), "4": Vector2(3600,820), "1": Vector2(5600,820), "3": Vector2(7600,820)},
+					"4": {"4": Vector2(1600,820), "2": Vector2(3600,820), "3": Vector2(5600,820), "1": Vector2(7600,820)},
+					"5": {"4": Vector2(1600,820), "3": Vector2(3600,820), "2": Vector2(5600,820), "1": Vector2(7600,820)},
+					"6": {"3": Vector2(1600,820), "4": Vector2(3600,820), "1": Vector2(5600,820), "2": Vector2(7600,820)},
+					"7": {"3": Vector2(1600,820), "1": Vector2(3600,820), "4": Vector2(5600,820), "2": Vector2(7600,820)},
+					"8": {"1": Vector2(1600,820), "3": Vector2(3600,820), "2": Vector2(5600,820), "4": Vector2(7600,820)}}
+var round_counter = 1
 var appendages = ["head", "shell", "legs", "leftArm", "rightArm"]
 var stats = ["acceleration", "resilience", "max_speed", "fire_rate", "projectile_speed", "luck"]
 var econ = ["gold", "stock1", "stock2", "stock3", "stock4"]
 var results = ["first", "second", "third", "fourth"]
 var instruments = ["organ", "piano", "trumpet", "whistle"]
+var colors = ["#009933", "#377a81", "#586B70", "#c7834d"]
 var what_pos = {}
 var race_order = []
 var race_complete = false
@@ -46,10 +57,11 @@ var stock_y_label_adj = 0
 var main_hud = true
 var rng_calls = 0
 var mode
-var id_list
-var id_name_list
-var id_stock_list
-var id_instrument_list
+var id_list = []
+var id_name_list = []
+var id_stock_list = []
+var id_instrument_list = []
+var id_color = []
 var local_turtle = {}
 var server_turtles = {}
 var start_time
@@ -156,3 +168,11 @@ func instrument_finder(server_id):
 			instrument = sid[1]
 			break
 	return instrument
+
+func color_finder(server_id):
+	var color = null
+	for sid in Inventory.id_color:
+		if server_id == sid[0]:
+			color = sid[1]
+			break
+	return color

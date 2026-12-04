@@ -48,10 +48,10 @@ sprite_frames = SubResource("SpriteFrames_r850d")
 [node name="shopHUD" parent="RaccoonBackground" instance=ExtResource("3_im1wo")]
 
 [node name="slot1" type="TextureButton" parent="RaccoonBackground"]
-offset_left = -1340.0
-offset_top = 16.0
-offset_right = -702.0
-offset_bottom = 397.0
+offset_left = -1343.0
+offset_top = -25.0
+offset_right = -705.0
+offset_bottom = 356.0
 texture_normal = ExtResource("3_gyq1v")
 ignore_texture_size = true
 stretch_mode = 3
@@ -69,10 +69,10 @@ text = "slot1 price
 horizontal_alignment = 1
 
 [node name="slot2" type="TextureButton" parent="RaccoonBackground"]
-offset_left = -510.0
-offset_top = -11.0
-offset_right = 105.0
-offset_bottom = 330.0
+offset_left = -501.0
+offset_top = -17.0
+offset_right = -21.0
+offset_bottom = 324.0
 texture_normal = ExtResource("4_tawjt")
 ignore_texture_size = true
 stretch_mode = 3
@@ -89,10 +89,10 @@ text = "slot2 price"
 horizontal_alignment = 1
 
 [node name="slot3" type="TextureButton" parent="RaccoonBackground"]
-offset_left = 166.0
-offset_top = 32.0
-offset_right = 822.0
-offset_bottom = 422.0
+offset_left = 244.0
+offset_top = 45.0
+offset_right = 900.0
+offset_bottom = 435.0
 texture_normal = ExtResource("5_fnmc7")
 ignore_texture_size = true
 stretch_mode = 3

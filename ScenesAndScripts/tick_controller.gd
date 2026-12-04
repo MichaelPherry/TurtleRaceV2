@@ -31,8 +31,9 @@ func spawn_players():
 			var player = turtle_scene.instantiate()
 			player.id = id
 			player.name_tag = Inventory.label_finder(player.id)
-			
-			player.global_position = start_pos[Inventory.server_turtles[id]["slot"] - 1]
+			player.self_color = Inventory.color_finder(player.id)
+			var round = str(Inventory.round_counter % 9)
+			player.global_position = Inventory.start_order[round][str(Inventory.server_turtles[id]["slot"])]#start_pos[Inventory.server_turtles[id]["slot"] - 1]
 			player.seed = Inventory.seed + counter
 			add_child(player)
 			counter += 1
@@ -45,6 +46,7 @@ func spawn_players():
 		var player = turtle_scene.instantiate()
 		player.name_tag = Inventory.boss_player_name
 		player.id = Inventory.sid_finder(player.name_tag)
+		player.self_color = Inventory.color_finder(player.id)
 		player.global_position = boss_pos[0]
 		player.seed = Inventory.seed + 0
 		add_child(player)
@@ -175,15 +177,18 @@ func use_item(player, body_part, name):
 	players.sort_custom(func(a,b):
 		return a.id < b.id
 	)
-	rand_shuffle(player, players)
-	var target = null
-	for i in players:
-		if i != player:
-			target = i
-			break
-	if target == null:
-		return
-	body_part.apply(player, target, name)
+	var targets = []
+	for shot in player.projectile_amt:
+		rand_shuffle(player, players)
+		var target = null
+		for i in players:
+			if i != player:
+				target = i
+				break
+		if target == null:
+			return
+		targets.append(target)
+	body_part.apply(player, targets, name)
 
 func rand_shuffle(player, normal_array):
 	for i in range(normal_array.size() - 1, 0, -1):

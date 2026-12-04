@@ -18,5 +18,6 @@ active = false
 animation = false
 type = "Trap"
 stay_in_hand = false
+passive = false
 keywords = Array[int]([])
 metadata/_custom_type_script = "uid://cqkhn8ptyrps3"
