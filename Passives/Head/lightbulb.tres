@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="Passive" load_steps=4 format=3 uid="uid://bjvwt0elu8708"]
+
+[ext_resource type="Script" uid="uid://dvp4uqxmdbnm5" path="res://Passives/passive.gd" id="1_apvq5"]
+[ext_resource type="Texture2D" uid="uid://bi8sksoa36bv2" path="res://Art/AlexArt/Items/Lightbulb/Light Bulb.png" id="1_n7r10"]
+[ext_resource type="PackedScene" uid="uid://dj7306of2y65y" path="res://Passives/Head/lightbulb.tscn" id="2_pat1r"]
+
+[resource]
+script = ExtResource("1_apvq5")
+name = "Lightbulb"
+description = "Decreases the cooldown of your other items by 1 second"
+price = 10
+icon = ExtResource("1_n7r10")
+passive_scene = ExtResource("2_pat1r")
+cooldown = 0
+type = ""
+metadata/_custom_type_script = "uid://dvp4uqxmdbnm5"

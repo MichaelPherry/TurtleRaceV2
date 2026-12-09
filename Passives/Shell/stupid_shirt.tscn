@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://brf53irk040gb"]
+
+[ext_resource type="Script" uid="uid://csv1il1wm3dqv" path="res://Passives/Shell/stupid_shirt.gd" id="1_jpycv"]
+
+[node name="StupidShirt" type="Node2D"]
+script = ExtResource("1_jpycv")

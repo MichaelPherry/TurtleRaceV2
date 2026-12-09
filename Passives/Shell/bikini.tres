@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="Passive" load_steps=4 format=3 uid="uid://bxojx2pmaob46"]
+
+[ext_resource type="Script" uid="uid://dvp4uqxmdbnm5" path="res://Passives/passive.gd" id="1_4bvlq"]
+[ext_resource type="Texture2D" uid="uid://b4a58b8dmkca5" path="res://Art/AlexArt/Items/Bikini/Bikini (1).png" id="1_fvbpg"]
+[ext_resource type="PackedScene" uid="uid://cf5qfhxsswpml" path="res://Passives/Shell/bikini.tscn" id="2_uklga"]
+
+[resource]
+script = ExtResource("1_4bvlq")
+name = "Bikini"
+description = "User has a 10% chance to dodge projectiles. Increases with luck."
+price = 10
+icon = ExtResource("1_fvbpg")
+passive_scene = ExtResource("2_uklga")
+cooldown = 0
+type = ""
+metadata/_custom_type_script = "uid://dvp4uqxmdbnm5"

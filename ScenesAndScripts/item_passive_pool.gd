@@ -4,8 +4,8 @@ var appendages = ["arm", "head", "shell", "legs"]
 var all_buffs = ["ankle_weights", "barbell", "dumbell", "kettlebell", "punching_bag", "resistance_band"]
 var all_items = {
 	"arm": ["fissile_cannon", "bear_trap", "machine_gun", "boomerang", "eel", "foam_finger"],
-	"head": ["propreller", "bunny_ears", "dunce_hat", "m1_helmet", "kings_crown", "halo", "cyborg_eye", "hairline"],
-	"shell": ["ammo_belt", "battery", "streaker_leaf", "suit", "angel_wings"],
+	"head": ["propreller", "bunny_ears", "dunce_hat", "m1_helmet", "kings_crown", "halo", "cyborg_eye", "hairline", "lightbulb"],
+	"shell": ["ammo_belt", "battery", "streaker_leaf", "suit", "angel_wings", "bikini", "chest_hair", "i'm_with_stupid"],
 	"legs": ["rollerskates", "cinderblocks", "rocketboots", "dress_shoes"]
 }
 
@@ -57,6 +57,10 @@ func head(item):
 			return load("res://Passives/Head/clown_wig.tres")
 		"hairline":
 			return load("res://Passives/Head/hairline.tres")
+		"lightbulb":
+			return load("res://Passives/Head/lightbulb.tres")
+		"mohawk":
+			return load("res://Passives/Head/mohawk.tres")
 
 func shell(item):
 	match item:
@@ -70,6 +74,12 @@ func shell(item):
 			return load("res://Passives/Shell/suit.tres")
 		"angel_wings":
 			return load("res://Passives/Shell/angel_wings.tres")
+		"bikini":
+			return load("res://Passives/Shell/bikini.tres")
+		"chest_hair":
+			return load("res://Passives/Shell/chest_hair.tres")
+		"i'm_with_stupid":
+			return load("res://Passives/Shell/stupid_shirt.tres")
 		
 func legs(item):
 	match item:

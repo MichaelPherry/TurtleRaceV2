@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://dj7306of2y65y"]
+
+[ext_resource type="Script" uid="uid://bes0mweescadp" path="res://Passives/Head/lightbulb.gd" id="1_rni8j"]
+
+[node name="Lightbulb" type="Node2D"]
+script = ExtResource("1_rni8j")

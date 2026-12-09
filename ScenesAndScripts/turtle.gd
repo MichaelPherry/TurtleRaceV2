@@ -55,6 +55,12 @@ var head_ready = false
 var shell_ready = false
 var legs_ready = false
 
+var left_cd_reducer = 0
+var right_cd_reducer = 0
+var head_cd_reducer = 0
+var shell_cd_reducer = 0
+var legs_cd_reducer = 0
+
 #Turtle stats
 var max_stamina = 100
 var current_stamina = 100
@@ -70,11 +76,14 @@ var fire_rate
 var projectile_speed
 var luck
 var stun = 0
+var hit_count = 0
+var prev_hit_count = 0
 
 #Turtle effects
 var asleep
 var projectile_amt = 1
 var dodge_percent = 0
+var chest_hair = false
 
 #Turtle properties
 var id
@@ -133,6 +142,7 @@ func _ready():
 	add_to_group("racing")
 	add_to_group("not_finished")
 	equip()
+	cooldown_reduce()
 	set_player_color()
 
 	
@@ -183,8 +193,13 @@ func tick(current_tick, tick_rate):
 		height = normal_height
 	else:
 		height = max_height
+	if chest_hair and hit_count != prev_hit_count:
+		max_speed -= shell_instance.speed_inc
+		shell_instance.speed_inc = hit_count * shell_instance.inc_amt
+		max_speed += shell_instance.speed_inc
+		prev_hit_count = hit_count
 
-	#visuals.position.y = height
+
 	collision.position.y = height 
 	if (current_tick % 2) == 0 and asleep == false:
 		current_speed = min(current_speed + acceleration, max_speed)
@@ -334,6 +349,7 @@ func invin_frames(stamina_damage = 0, projectile_keywords = null):
 				extra_hit_stun = true
 
 	current_stamina -= stamina_damage
+	hit_count += 1
 	update_stamina_bar()
 	var sped = sim_position.y
 	#current_speed = min(current_speed, current_speed * resilience)
@@ -449,6 +465,19 @@ func miss_label(offset):
 	tween.tween_property(miss_label, "position", direction * 400, 0.7)
 	tween.tween_property(miss_label, "modulate:a", 0.0, 0.7)
 	tween.chain().tween_callback(miss_label.queue_free)
+
+func cooldown_reduce():
+	left_arm_cooldown_max = max(1, left_arm_cooldown_max - left_cd_reducer)
+	left_arm_cooldown = left_arm_cooldown_max
+	right_arm_cooldown_max = max(1, right_arm_cooldown_max - right_cd_reducer)
+	right_arm_cooldown = right_arm_cooldown_max
+	head_cooldown_max = max(1, head_cooldown_max - head_cd_reducer)
+	head_cooldown = head_cooldown_max
+	shell_cooldown_max = max(1, shell_cooldown_max - shell_cd_reducer)
+	shell_cooldown = shell_cooldown_max
+	legs_cooldown_max = max(1, legs_cooldown_max - legs_cd_reducer)
+	legs_cooldown = legs_cooldown_max
+
 
 func set_player_color():
 	for sprite in animated_list:

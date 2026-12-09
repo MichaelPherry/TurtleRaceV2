@@ -1,4 +1,4 @@
-[gd_scene load_steps=367 format=3 uid="uid://1usxicevamun"]
+[gd_scene load_steps=407 format=3 uid="uid://1usxicevamun"]
 
 [ext_resource type="Script" uid="uid://dukpxyrxhenc5" path="res://ScenesAndScripts/inventory_turtle.gd" id="1_v3plr"]
 [ext_resource type="Texture2D" uid="uid://0exc081f571d" path="res://Art/AlexArt/Items/AngelWings/Active/A Angel Wings0001.png" id="2_jk03v"]
@@ -163,18 +163,28 @@
 [ext_resource type="Texture2D" uid="uid://cgdvk3rmp8kei" path="res://Art/AlexArt/Items/Propeller/Propellor Hat0009.png" id="100_sxk8n"]
 [ext_resource type="Texture2D" uid="uid://bhpubkgiwi0nf" path="res://Art/AlexArt/Items/Propeller/Propellor Hat0010.png" id="101_5xir1"]
 [ext_resource type="Texture2D" uid="uid://fgcp5hmsfmvs" path="res://Art/AlexArt/green_turt/head/Head0001.png" id="102_oa20g"]
+[ext_resource type="Texture2D" uid="uid://btkuf6e3yhiq7" path="res://Art/AlexArt/Items/Bikini/Bikini0001.png" id="103_6enbx"]
 [ext_resource type="Texture2D" uid="uid://blm3qvethji6m" path="res://Art/AlexArt/green_turt/head/Head0002.png" id="103_o3bvy"]
+[ext_resource type="Texture2D" uid="uid://uu4yqgb64l0e" path="res://Art/AlexArt/Items/Bikini/Bikini0002.png" id="104_6cao3"]
 [ext_resource type="Texture2D" uid="uid://wxdyjtq4froy" path="res://Art/AlexArt/green_turt/head/Head0003.png" id="104_wrlqu"]
 [ext_resource type="Texture2D" uid="uid://d0y24q8dasxiw" path="res://Art/AlexArt/green_turt/head/Head0004.png" id="105_xgpkt"]
+[ext_resource type="Texture2D" uid="uid://tfeoxv67u6d4" path="res://Art/AlexArt/Items/Bikini/Bikini0003.png" id="105_xqu0j"]
+[ext_resource type="Texture2D" uid="uid://btxprnfipr3d0" path="res://Art/AlexArt/Items/Bikini/Bikini0004.png" id="106_2te18"]
 [ext_resource type="Texture2D" uid="uid://bgh6hlwad8e2" path="res://Art/AlexArt/green_turt/head/Head0005.png" id="106_8qs44"]
+[ext_resource type="Texture2D" uid="uid://4qkrwt503cjp" path="res://Art/AlexArt/Items/Bikini/Bikini0005.png" id="107_cpb7q"]
 [ext_resource type="Texture2D" uid="uid://bfihi4vj5eprs" path="res://Art/AlexArt/green_turt/head/Head0006.png" id="107_cvkwj"]
+[ext_resource type="Texture2D" uid="uid://cdb56apcntdx6" path="res://Art/AlexArt/Items/Bikini/Bikini0006.png" id="108_1mfgm"]
 [ext_resource type="Texture2D" uid="uid://c7bb2uh42ivw3" path="res://Art/AlexArt/green_turt/head/Head0007.png" id="108_y4x6b"]
+[ext_resource type="Texture2D" uid="uid://ddj3v2q8yor5t" path="res://Art/AlexArt/Items/Bikini/Bikini0007.png" id="109_3ur1u"]
 [ext_resource type="Texture2D" uid="uid://bhxv72sabxcwo" path="res://Art/AlexArt/green_turt/head/Head0008.png" id="109_6g3d5"]
 [ext_resource type="Texture2D" uid="uid://douc5aypldy2u" path="res://Art/AlexArt/green_turt/head/Head0009.png" id="110_i356r"]
+[ext_resource type="Texture2D" uid="uid://qf244qdj0f6k" path="res://Art/AlexArt/Items/Bikini/Bikini0008.png" id="110_iy1ud"]
 [ext_resource type="Texture2D" uid="uid://cq7trmd41wc73" path="res://Art/AlexArt/green_turt/head/Head0010.png" id="111_6l040"]
+[ext_resource type="Texture2D" uid="uid://cjcluuwldvilh" path="res://Art/AlexArt/Items/Bikini/Bikini0009.png" id="111_qrew7"]
 [ext_resource type="Texture2D" uid="uid://tod0w1tu30jh" path="res://Art/AlexArt/green_turt/face/Face0001.png" id="112_14s0d"]
 [ext_resource type="Texture2D" uid="uid://dwnd66depgrt" path="res://Art/AlexArt/Items/SecondHead/Second Head0001.png" id="112_agiho"]
 [ext_resource type="Texture2D" uid="uid://dlhueppp5m0o5" path="res://Art/AlexArt/Items/M1Helmet/M1 Helmet0001.png" id="112_powbn"]
+[ext_resource type="Texture2D" uid="uid://bldl73pchbrfc" path="res://Art/AlexArt/Items/Bikini/Bikini0010.png" id="112_rc71o"]
 [ext_resource type="Texture2D" uid="uid://cfxj3bi3agp30" path="res://Art/AlexArt/Items/Crown/Crown0001.png" id="112_tbumr"]
 [ext_resource type="Texture2D" uid="uid://xc63b73x2dct" path="res://Art/AlexArt/green_turt/face/Face0002.png" id="113_5govq"]
 [ext_resource type="Texture2D" uid="uid://comqac1vugp5o" path="res://Art/AlexArt/Items/M1Helmet/M1 Helmet0002.png" id="113_262yj"]
@@ -252,6 +262,16 @@
 [ext_resource type="Texture2D" uid="uid://cfmxf8pi41dgt" path="res://Art/AlexArt/green_turt/rightArm/R Arm0009.png" id="140_tieid"]
 [ext_resource type="Texture2D" uid="uid://b6u3euloy7wtu" path="res://Art/AlexArt/Items/Hairline/R Hair0010.png" id="141_01cei"]
 [ext_resource type="Texture2D" uid="uid://bhrpikltc8fxj" path="res://Art/AlexArt/green_turt/rightArm/R Arm0010.png" id="141_2dklo"]
+[ext_resource type="Texture2D" uid="uid://21hcvix0d7ht" path="res://Art/AlexArt/Items/CyborgEye/Cyborg Eye0001.png" id="153_j35k3"]
+[ext_resource type="Texture2D" uid="uid://foa5cg6x0fr" path="res://Art/AlexArt/Items/CyborgEye/Cyborg Eye0002.png" id="154_vkmdl"]
+[ext_resource type="Texture2D" uid="uid://q8xbsly30n10" path="res://Art/AlexArt/Items/CyborgEye/Cyborg Eye0003.png" id="155_0o7yh"]
+[ext_resource type="Texture2D" uid="uid://c6oyrx1y3m18h" path="res://Art/AlexArt/Items/CyborgEye/Cyborg Eye0004.png" id="156_d85x0"]
+[ext_resource type="Texture2D" uid="uid://ca0mhvnpoe4xg" path="res://Art/AlexArt/Items/CyborgEye/Cyborg Eye0005.png" id="157_nunfk"]
+[ext_resource type="Texture2D" uid="uid://cu2xfw2o1fmkq" path="res://Art/AlexArt/Items/CyborgEye/Cyborg Eye0006.png" id="158_ynhai"]
+[ext_resource type="Texture2D" uid="uid://b152kr6hnox8v" path="res://Art/AlexArt/Items/CyborgEye/Cyborg Eye0007.png" id="159_v1j3j"]
+[ext_resource type="Texture2D" uid="uid://bhdyr7excy8l8" path="res://Art/AlexArt/Items/CyborgEye/Cyborg Eye0008.png" id="160_hkb61"]
+[ext_resource type="Texture2D" uid="uid://bxdo6ejixqvvt" path="res://Art/AlexArt/Items/CyborgEye/Cyborg Eye0009.png" id="161_xrqqy"]
+[ext_resource type="Texture2D" uid="uid://cqeow0i4hhp8v" path="res://Art/AlexArt/Items/CyborgEye/Cyborg Eye0010.png" id="162_clysd"]
 [ext_resource type="Texture2D" uid="uid://cmwhsfvyp6jut" path="res://Art/AlexArt/Items/BearTrap/L Bear Trap0001.png" id="162_lktwl"]
 [ext_resource type="Texture2D" uid="uid://dso2vr6fh5pks" path="res://Art/AlexArt/Items/newFissile/L Fissile0001.png" id="162_vnm0a"]
 [ext_resource type="Texture2D" uid="uid://cje8eddwy1ncb" path="res://Art/AlexArt/Items/BearTrap/L Bear Trap0002.png" id="163_n2fkx"]
@@ -294,14 +314,24 @@
 [ext_resource type="Texture2D" uid="uid://vijkujp0uw3l" path="res://Art/AlexArt/Items/BearTrap/R Bear Trap0010.png" id="201_sxk8n"]
 [ext_resource type="Texture2D" uid="uid://bdurqqv2gh4ky" path="res://Art/AlexArt/Items/MachineGun/Machine Gun Left Arm0001.png" id="202_2dklo"]
 [ext_resource type="Texture2D" uid="uid://8ddd5jw7otb4" path="res://Art/AlexArt/Items/MachineGun/Machine Gun Left Arm0002.png" id="203_dwpl3"]
+[ext_resource type="Texture2D" uid="uid://cnmerdek5x68m" path="res://Art/AlexArt/Items/Lightbulb/LightBulb0001.png" id="203_juv1s"]
 [ext_resource type="Texture2D" uid="uid://co1au58et8fmt" path="res://Art/AlexArt/Items/MachineGun/Machine Gun Left Arm0003.png" id="204_p6htg"]
+[ext_resource type="Texture2D" uid="uid://ywtfjokd01e5" path="res://Art/AlexArt/Items/Lightbulb/LightBulb0002.png" id="204_pqcnk"]
+[ext_resource type="Texture2D" uid="uid://b0s8pysqe4byf" path="res://Art/AlexArt/Items/Lightbulb/LightBulb0003.png" id="205_7co2q"]
 [ext_resource type="Texture2D" uid="uid://c87cjxqqg56o7" path="res://Art/AlexArt/Items/MachineGun/Machine Gun Left Arm0004.png" id="205_kep4w"]
+[ext_resource type="Texture2D" uid="uid://brx5vbfyqaoca" path="res://Art/AlexArt/Items/Lightbulb/LightBulb0004.png" id="206_3eblt"]
 [ext_resource type="Texture2D" uid="uid://cwtbedd1bfd4e" path="res://Art/AlexArt/Items/MachineGun/Machine Gun Left Arm0005.png" id="206_ahedd"]
+[ext_resource type="Texture2D" uid="uid://dieuxe0jjd1jf" path="res://Art/AlexArt/Items/Lightbulb/LightBulb0005.png" id="207_j8sr1"]
 [ext_resource type="Texture2D" uid="uid://llvoumn8kmr8" path="res://Art/AlexArt/Items/MachineGun/Machine Gun Left Arm0006.png" id="207_jb5pd"]
 [ext_resource type="Texture2D" uid="uid://clffi2qts186k" path="res://Art/AlexArt/Items/MachineGun/Machine Gun Left Arm0007.png" id="208_cnq8f"]
+[ext_resource type="Texture2D" uid="uid://bnimkqvs8n7r1" path="res://Art/AlexArt/Items/Lightbulb/LightBulb0006.png" id="208_f81xp"]
+[ext_resource type="Texture2D" uid="uid://jubp60un2r3d" path="res://Art/AlexArt/Items/Lightbulb/LightBulb0007.png" id="209_3b0a0"]
 [ext_resource type="Texture2D" uid="uid://domnmrm8fymvf" path="res://Art/AlexArt/Items/MachineGun/Machine Gun Left Arm0008.png" id="209_hd4ig"]
+[ext_resource type="Texture2D" uid="uid://byqhy123uj1tv" path="res://Art/AlexArt/Items/Lightbulb/LightBulb0008.png" id="210_214kp"]
 [ext_resource type="Texture2D" uid="uid://bahfgrtoxq6as" path="res://Art/AlexArt/Items/MachineGun/Machine Gun Left Arm0009.png" id="210_ysfx4"]
 [ext_resource type="Texture2D" uid="uid://dc6jop148ha4x" path="res://Art/AlexArt/Items/MachineGun/Machine Gun Left Arm0010.png" id="211_jrjgt"]
+[ext_resource type="Texture2D" uid="uid://xa8qrvhyqkfa" path="res://Art/AlexArt/Items/Lightbulb/LightBulb0009.png" id="211_xmhm5"]
+[ext_resource type="Texture2D" uid="uid://ixlpfjkp5vow" path="res://Art/AlexArt/Items/Lightbulb/LightBulb0010.png" id="212_ow4nf"]
 [ext_resource type="Texture2D" uid="uid://do848j1m8wqj5" path="res://Art/AlexArt/Items/Eel/Eel Left Arm0001.png" id="212_qn86t"]
 [ext_resource type="Texture2D" uid="uid://bs73tf8s60n0t" path="res://Art/AlexArt/Items/Eel/Eel Left Arm0002.png" id="213_wac7l"]
 [ext_resource type="Texture2D" uid="uid://bpv1svy20e3ys" path="res://Art/AlexArt/Items/Eel/Eel Left Arm0003.png" id="214_lsrpq"]
@@ -312,6 +342,16 @@
 [ext_resource type="Texture2D" uid="uid://ckj2qho2ytlqm" path="res://Art/AlexArt/Items/Eel/Eel Left Arm0008.png" id="219_4s2ls"]
 [ext_resource type="Texture2D" uid="uid://tfjq0613lo6" path="res://Art/AlexArt/Items/Eel/Eel Left Arm0009.png" id="220_4eq7x"]
 [ext_resource type="Texture2D" uid="uid://odpako5oy3fj" path="res://Art/AlexArt/Items/Eel/Eel Left Arm0010.png" id="221_glxtx"]
+[ext_resource type="Texture2D" uid="uid://7cxu3evg6pfk" path="res://Art/AlexArt/Items/Mohawk/Mohawk0001.png" id="223_y4dao"]
+[ext_resource type="Texture2D" uid="uid://dgdpggp3siefn" path="res://Art/AlexArt/Items/Mohawk/Mohawk0002.png" id="224_50rvs"]
+[ext_resource type="Texture2D" uid="uid://cj0b8uljona5t" path="res://Art/AlexArt/Items/Mohawk/Mohawk0003.png" id="225_7fqrd"]
+[ext_resource type="Texture2D" uid="uid://bdatdhfnku6qo" path="res://Art/AlexArt/Items/Mohawk/Mohawk0004.png" id="226_uxlsf"]
+[ext_resource type="Texture2D" uid="uid://b36j7iobjaf08" path="res://Art/AlexArt/Items/Mohawk/Mohawk0005.png" id="227_8t3b0"]
+[ext_resource type="Texture2D" uid="uid://c6bfspy5k4m7k" path="res://Art/AlexArt/Items/Mohawk/Mohawk0006.png" id="228_y73xr"]
+[ext_resource type="Texture2D" uid="uid://5jm6rbnjatnk" path="res://Art/AlexArt/Items/Mohawk/Mohawk0007.png" id="229_c45u5"]
+[ext_resource type="Texture2D" uid="uid://bur622yn2nip1" path="res://Art/AlexArt/Items/Mohawk/Mohawk0008.png" id="230_1hiky"]
+[ext_resource type="Texture2D" uid="uid://ct8aemqc6ulad" path="res://Art/AlexArt/Items/Mohawk/Mohawk0009.png" id="231_wq18l"]
+[ext_resource type="Texture2D" uid="uid://cpps4uv3t18yk" path="res://Art/AlexArt/Items/Mohawk/Mohawk0010.png" id="232_vis21"]
 [ext_resource type="Texture2D" uid="uid://c24f1o21jl1qj" path="res://Art/AlexArt/Items/MachineGun/Machine Gun Right Arm0001.png" id="242_qn86t"]
 [ext_resource type="Texture2D" uid="uid://h5i75aqnf5fn" path="res://Art/AlexArt/Items/MachineGun/Machine Gun Right Arm0002.png" id="243_wac7l"]
 [ext_resource type="Texture2D" uid="uid://dl77e3oxo85rp" path="res://Art/AlexArt/Items/MachineGun/Machine Gun Right Arm0003.png" id="244_lsrpq"]
@@ -734,6 +774,41 @@ animations = [{
 }, {
 "frames": [{
 "duration": 1.0,
+"texture": ExtResource("103_6enbx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("104_6cao3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("105_xqu0j")
+}, {
+"duration": 1.0,
+"texture": ExtResource("106_2te18")
+}, {
+"duration": 1.0,
+"texture": ExtResource("107_cpb7q")
+}, {
+"duration": 1.0,
+"texture": ExtResource("108_1mfgm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("109_3ur1u")
+}, {
+"duration": 1.0,
+"texture": ExtResource("110_iy1ud")
+}, {
+"duration": 1.0,
+"texture": ExtResource("111_qrew7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("112_rc71o")
+}],
+"loop": true,
+"name": &"Bikini",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
 "texture": ExtResource("62_hj54k")
 }, {
 "duration": 1.0,
@@ -884,6 +959,41 @@ animations = [{
 }, {
 "frames": [{
 "duration": 1.0,
+"texture": ExtResource("153_j35k3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("154_vkmdl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("155_0o7yh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("156_d85x0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("157_nunfk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("158_ynhai")
+}, {
+"duration": 1.0,
+"texture": ExtResource("159_v1j3j")
+}, {
+"duration": 1.0,
+"texture": ExtResource("160_hkb61")
+}, {
+"duration": 1.0,
+"texture": ExtResource("161_xrqqy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("162_clysd")
+}],
+"loop": true,
+"name": &"Cyborg Eye",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
 "texture": ExtResource("82_n2fkx")
 }, {
 "duration": 1.0,
@@ -1024,6 +1134,41 @@ animations = [{
 }, {
 "frames": [{
 "duration": 1.0,
+"texture": ExtResource("203_juv1s")
+}, {
+"duration": 1.0,
+"texture": ExtResource("204_pqcnk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("205_7co2q")
+}, {
+"duration": 1.0,
+"texture": ExtResource("206_3eblt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("207_j8sr1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("208_f81xp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("209_3b0a0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("210_214kp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("211_xmhm5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("212_ow4nf")
+}],
+"loop": true,
+"name": &"Lightbulb",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
 "texture": ExtResource("112_powbn")
 }, {
 "duration": 1.0,
@@ -1055,6 +1200,41 @@ animations = [{
 }],
 "loop": true,
 "name": &"M1 Helmet",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("223_y4dao")
+}, {
+"duration": 1.0,
+"texture": ExtResource("224_50rvs")
+}, {
+"duration": 1.0,
+"texture": ExtResource("225_7fqrd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("226_uxlsf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("227_8t3b0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("228_y73xr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("229_c45u5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("230_1hiky")
+}, {
+"duration": 1.0,
+"texture": ExtResource("231_wq18l")
+}, {
+"duration": 1.0,
+"texture": ExtResource("232_vis21")
+}],
+"loop": true,
+"name": &"Mohawk",
 "speed": 10.0
 }, {
 "frames": [{
