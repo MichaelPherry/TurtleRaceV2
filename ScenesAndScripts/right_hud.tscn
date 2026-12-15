@@ -1,0 +1,156 @@
+[gd_scene load_steps=4 format=3 uid="uid://dry7ma6insch7"]
+
+[ext_resource type="Script" uid="uid://ox6uvqc2medu" path="res://ScenesAndScripts/right_hud.gd" id="1_8a1sr"]
+[ext_resource type="PackedScene" uid="uid://dabq3t0pacfc1" path="res://ScenesAndScripts/inventory_item.tscn" id="2_xmetu"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_8a1sr"]
+
+[node name="RightHud" type="CanvasLayer"]
+script = ExtResource("1_8a1sr")
+
+[node name="PlayerStats" type="PanelContainer" parent="."]
+offset_left = 4.0
+offset_right = 301.0
+offset_bottom = 308.0
+size_flags_horizontal = 3
+theme_override_styles/panel = SubResource("StyleBoxEmpty_8a1sr")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="PlayerStats"]
+layout_mode = 2
+
+[node name="currentSpeed" type="Label" parent="PlayerStats/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_font_sizes/font_size = 24
+text = "Current Speed:"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="acceleration" type="Label" parent="PlayerStats/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_font_sizes/font_size = 24
+text = "Acceleration:"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="maxSpeed" type="Label" parent="PlayerStats/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_font_sizes/font_size = 24
+text = "Max Speed:"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="fireRate" type="Label" parent="PlayerStats/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_font_sizes/font_size = 24
+text = "Fire Rate:"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="projectileSpeed" type="Label" parent="PlayerStats/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_font_sizes/font_size = 24
+text = "Projectile Speed:"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="luck" type="Label" parent="PlayerStats/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_font_sizes/font_size = 24
+text = "Luck:"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="FireStats" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 0
+offset_top = 1308.0
+offset_right = 314.0
+offset_bottom = 1308.0
+size_flags_horizontal = 3
+
+[node name="Inventory" type="PanelContainer" parent="."]
+offset_left = 1606.0
+offset_right = 1920.0
+offset_bottom = 1073.0
+
+[node name="ItemContainer" type="VBoxContainer" parent="Inventory"]
+layout_mode = 2
+theme_override_constants/separation = 10
+alignment = 1
+
+[node name="HeadSlot" type="HBoxContainer" parent="Inventory/ItemContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="Inventory/ItemContainer/HeadSlot"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 24
+text = "Head "
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Head" parent="Inventory/ItemContainer/HeadSlot" instance=ExtResource("2_xmetu")]
+layout_mode = 2
+
+[node name="ShellSlot" type="HBoxContainer" parent="Inventory/ItemContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="Inventory/ItemContainer/ShellSlot"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 24
+text = "Shell "
+horizontal_alignment = 1
+
+[node name="Shell" parent="Inventory/ItemContainer/ShellSlot" instance=ExtResource("2_xmetu")]
+layout_mode = 2
+
+[node name="LeftArmSlot" type="HBoxContainer" parent="Inventory/ItemContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="Inventory/ItemContainer/LeftArmSlot"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 24
+text = "LArm"
+horizontal_alignment = 1
+
+[node name="LeftArm" parent="Inventory/ItemContainer/LeftArmSlot" instance=ExtResource("2_xmetu")]
+layout_mode = 2
+
+[node name="RightArmSlot" type="HBoxContainer" parent="Inventory/ItemContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="Inventory/ItemContainer/RightArmSlot"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 24
+text = "RArm"
+horizontal_alignment = 1
+
+[node name="RightArm" parent="Inventory/ItemContainer/RightArmSlot" instance=ExtResource("2_xmetu")]
+layout_mode = 2
+
+[node name="LegsSlot" type="HBoxContainer" parent="Inventory/ItemContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="Inventory/ItemContainer/LegsSlot"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 24
+text = "Legs "
+horizontal_alignment = 1
+
+[node name="Legs" parent="Inventory/ItemContainer/LegsSlot" instance=ExtResource("2_xmetu")]
+layout_mode = 2
+
+[node name="ToggleHUD" type="Button" parent="."]
+offset_left = 1555.0
+offset_top = 423.0
+offset_right = 1602.0
+offset_bottom = 537.0
+theme_override_font_sizes/font_size = 64
+text = "-"
+
+[connection signal="pressed" from="ToggleHUD" to="." method="_on_toggle_hud_pressed"]

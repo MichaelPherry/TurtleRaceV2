@@ -2,7 +2,7 @@
 
 [ext_resource type="PackedScene" uid="uid://cyxkr31lx45dl" path="res://Passives/Shell/ammo_belt.tscn" id="1_24ltj"]
 [ext_resource type="Script" uid="uid://dvp4uqxmdbnm5" path="res://Passives/passive.gd" id="1_b1ugm"]
-[ext_resource type="Texture2D" uid="uid://pg65jsjmphvo" path="res://Art/AlexArt/Items/AmmoBelt/Ammo Belt shop_adj.png" id="1_taggb"]
+[ext_resource type="Texture2D" uid="uid://c7xivhpswio72" path="res://Art/AlexArt/Items/AmmoBelt/Ammo Belt shop.png" id="1_taggb"]
 
 [resource]
 script = ExtResource("1_b1ugm")
