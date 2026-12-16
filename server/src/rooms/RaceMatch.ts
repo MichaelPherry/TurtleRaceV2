@@ -64,6 +64,7 @@ export class RaceMatch extends Room {
     private resultsTimeout: ReturnType<typeof setTimeout> | null = null;
     private resultsProcessed = false;
     private startResultsCheck = false;
+    private disposed = false;
 
 
     players: Record<string, Player> = {};
@@ -176,6 +177,10 @@ export class RaceMatch extends Room {
             this.bossRaceActive = false;  
             this.raceStart(client);
         })
+        
+        this.onMessage("gameover", (client, message) => {
+            this.returnPlayersToLobby();
+        })
 
         this.onMessage("keepingServerUp", (client, message) => {
             void 0;
@@ -249,6 +254,10 @@ export class RaceMatch extends Room {
     }
 
      onLeave(client: any) {
+        if (!client.sessionId) {
+        console.warn("Player data already missing:", client.sessionId);
+        return;
+    }
         console.log(client.sessionId, "left race");
         this.availableRaceStarts.push(this.players[client.sessionId].slot);
         this.name_list.push(this.players[client.sessionId].name);
@@ -401,7 +410,15 @@ export class RaceMatch extends Room {
         this.broadcast("send_boss_turtles", [this.players, this.players[challengerId].name, {"Rabbit": bosses.bosses["Rabbit"]}]);
     }
 
+    private returnPlayersToLobby() {
+        for (const client of this.clients) {
+            client.leave();
+        }
+    }
+
     onDispose() {
+        this.disposed = true;
+        
         if (this.nextRaceTimer !== null) {
             clearTimeout(this.nextRaceTimer);
             this.nextRaceTimer = null;

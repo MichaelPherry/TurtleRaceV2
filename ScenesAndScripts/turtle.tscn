@@ -1866,7 +1866,7 @@ animation = &"Dress Shoes"
 [node name="Belly" type="AnimatedSprite2D" parent="Visuals"]
 material = SubResource("ShaderMaterial_tatl6")
 sprite_frames = SubResource("SpriteFrames_6ivxv")
-animation = &"Bikini"
+animation = &"Battery"
 
 [node name="Head" type="AnimatedSprite2D" parent="Visuals"]
 material = SubResource("ShaderMaterial_3uo4m")
@@ -1880,24 +1880,18 @@ sprite_frames = SubResource("SpriteFrames_mqv1x")
 [node name="LeftArm" type="AnimatedSprite2D" parent="Visuals"]
 material = SubResource("ShaderMaterial_yw5jp")
 sprite_frames = SubResource("SpriteFrames_2lp8t")
-animation = &"Foam Finger"
+animation = &"Eel"
 
 [node name="RightArm" type="AnimatedSprite2D" parent="Visuals"]
 material = SubResource("ShaderMaterial_wsa48")
 sprite_frames = SubResource("SpriteFrames_cv87c")
-animation = &"Foam Finger"
+animation = &"Machine Gun"
 
 [node name="PlayerUI" type="Control" parent="Visuals"]
 layout_mode = 3
-anchors_preset = 8
-anchor_left = 0.5
-anchor_top = 0.5
-anchor_right = 0.5
-anchor_bottom = 0.5
-offset_top = 250.0
-offset_bottom = 250.0
-grow_horizontal = 2
-grow_vertical = 2
+anchors_preset = 0
+offset_top = 191.0
+offset_bottom = 191.0
 size_flags_horizontal = 4
 
 [node name="StaminaBar" type="ProgressBar" parent="Visuals/PlayerUI"]

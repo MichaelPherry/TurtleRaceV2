@@ -95,7 +95,7 @@ func item_roll():
 	roll_counter += 1
 	roll_cost_label.text = str(roll_cost + roll_counter) + "$ to Roll"
 	#item layout below [appendage, item]
-	Inventory.item_1 = ["shell", "ammo_belt"]#rand_items()
+	Inventory.item_1 = rand_items()
 	Inventory.item_2 = rand_items()
 	Inventory.item_3 = rand_items()
 

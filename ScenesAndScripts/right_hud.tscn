@@ -95,6 +95,7 @@ horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="Head" parent="Inventory/ItemContainer/HeadSlot" instance=ExtResource("2_xmetu")]
+custom_minimum_size = Vector2(220, 220)
 layout_mode = 2
 
 [node name="ShellSlot" type="HBoxContainer" parent="Inventory/ItemContainer"]
@@ -107,6 +108,7 @@ text = "Shell "
 horizontal_alignment = 1
 
 [node name="Shell" parent="Inventory/ItemContainer/ShellSlot" instance=ExtResource("2_xmetu")]
+custom_minimum_size = Vector2(220, 220)
 layout_mode = 2
 
 [node name="LeftArmSlot" type="HBoxContainer" parent="Inventory/ItemContainer"]
@@ -119,6 +121,7 @@ text = "LArm"
 horizontal_alignment = 1
 
 [node name="LeftArm" parent="Inventory/ItemContainer/LeftArmSlot" instance=ExtResource("2_xmetu")]
+custom_minimum_size = Vector2(220, 220)
 layout_mode = 2
 
 [node name="RightArmSlot" type="HBoxContainer" parent="Inventory/ItemContainer"]
@@ -131,6 +134,7 @@ text = "RArm"
 horizontal_alignment = 1
 
 [node name="RightArm" parent="Inventory/ItemContainer/RightArmSlot" instance=ExtResource("2_xmetu")]
+custom_minimum_size = Vector2(220, 220)
 layout_mode = 2
 
 [node name="LegsSlot" type="HBoxContainer" parent="Inventory/ItemContainer"]
@@ -143,6 +147,7 @@ text = "Legs "
 horizontal_alignment = 1
 
 [node name="Legs" parent="Inventory/ItemContainer/LegsSlot" instance=ExtResource("2_xmetu")]
+custom_minimum_size = Vector2(220, 220)
 layout_mode = 2
 
 [node name="ToggleHUD" type="Button" parent="."]

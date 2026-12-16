@@ -83,10 +83,14 @@ func _on_message_received(type, message):
 		Inventory.id_name_list = message
 	elif type == "id_with_stock":
 		Inventory.id_stock_list = message
-		Inventory.stock1_turt = message[0][0]
-		Inventory.stock2_turt = message[1][0]
-		Inventory.stock3_turt = message[2][0]
-		Inventory.stock4_turt = message[3][0]
+		if len(message) >= 1:
+			Inventory.stock1_turt = message[0][0]
+		if len(message) >= 2:
+			Inventory.stock2_turt = message[1][0]
+		if len(message) >= 3:
+			Inventory.stock3_turt = message[2][0]
+		if len(message) == 4:
+			Inventory.stock4_turt = message[3][0]
 	elif type == "round_results":
 		Inventory.rounds = message[0]
 		Inventory.round_results = message[1]
