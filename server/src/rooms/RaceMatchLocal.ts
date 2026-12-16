@@ -137,6 +137,10 @@ export class RaceMatchLocal extends Room {
             this.raceStart(client);
         })
 
+        this.onMessage("gameover", (client, message) => {
+            this.returnPlayersToLobby();
+        })
+
         this.onMessage("keepingServerUp", (client, message) => {
             void 0;
         });
@@ -352,6 +356,12 @@ export class RaceMatchLocal extends Room {
         console.log(" new clients and players ", [this.maxClients, this.players]);
         this.raceStart(client);
      }
+
+    private returnPlayersToLobby() {
+        for (const client of this.clients) {
+            client.leave();
+        }
+    }
 
      raceStart(client: any){
         var counter = 0
