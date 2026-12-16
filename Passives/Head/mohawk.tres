@@ -1,7 +1,7 @@
 [gd_resource type="Resource" script_class="Passive" load_steps=4 format=3 uid="uid://c251h1u8skool"]
 
 [ext_resource type="Texture2D" uid="uid://1t6345ckss3b" path="res://Art/AlexArt/Items/Mohawk/Mohawk.png" id="1_j16j7"]
-[ext_resource type="PackedScene" uid="uid://cxbpmsmap8oen" path="res://Passives/Shell/chest_hair.tscn" id="2_cceya"]
+[ext_resource type="PackedScene" uid="uid://cxbpmsmap8oen" path="res://Passives/Head/mohawk.tscn" id="2_cceya"]
 [ext_resource type="Script" uid="uid://dvp4uqxmdbnm5" path="res://Passives/passive.gd" id="3_g0t3w"]
 
 [resource]

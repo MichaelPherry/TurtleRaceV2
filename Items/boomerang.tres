@@ -7,7 +7,7 @@
 [resource]
 script = ExtResource("1_y0ien")
 name = "Boomerang"
-description = ""
+description = "Arm: User throws a boomerang. Once it reaches it's target loops back to the user. If the user catches it, it fires again immediately"
 price = 10
 body_part = ""
 icon = ExtResource("1_dmjum")
@@ -18,4 +18,6 @@ active = false
 animation = false
 type = "Projectile"
 stay_in_hand = false
+passive = false
+keywords = Array[int]([])
 metadata/_custom_type_script = "uid://cqkhn8ptyrps3"

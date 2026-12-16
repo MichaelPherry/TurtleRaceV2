@@ -32,7 +32,7 @@ func spawn_players():
 			player.id = id
 			player.name_tag = Inventory.label_finder(player.id)
 			player.self_color = Inventory.color_finder(player.id)
-			var round = str(Inventory.round_counter % 9)
+			var round = str(Inventory.round_counter % 8)
 			player.global_position = Inventory.start_order[round][str(Inventory.server_turtles[id]["slot"])]#start_pos[Inventory.server_turtles[id]["slot"] - 1]
 			player.seed = Inventory.seed + counter
 			add_child(player)

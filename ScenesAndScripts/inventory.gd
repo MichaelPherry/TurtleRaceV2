@@ -34,15 +34,15 @@ extends Node
 #	}
 ##007A29
 
-var start_order = {"1": {"1": Vector2(1600,820), "2": Vector2(3600,820), "3": Vector2(5600,820), "4": Vector2(7600,820)},
-					"2": {"2": Vector2(1600,820), "1": Vector2(3600,820), "4": Vector2(5600,820), "3": Vector2(7600,820)},
-					"3": {"2": Vector2(1600,820), "4": Vector2(3600,820), "1": Vector2(5600,820), "3": Vector2(7600,820)},
-					"4": {"4": Vector2(1600,820), "2": Vector2(3600,820), "3": Vector2(5600,820), "1": Vector2(7600,820)},
-					"5": {"4": Vector2(1600,820), "3": Vector2(3600,820), "2": Vector2(5600,820), "1": Vector2(7600,820)},
-					"6": {"3": Vector2(1600,820), "4": Vector2(3600,820), "1": Vector2(5600,820), "2": Vector2(7600,820)},
-					"7": {"3": Vector2(1600,820), "1": Vector2(3600,820), "4": Vector2(5600,820), "2": Vector2(7600,820)},
-					"8": {"1": Vector2(1600,820), "3": Vector2(3600,820), "2": Vector2(5600,820), "4": Vector2(7600,820)}}
-var round_counter = 1
+var start_order = {"0": {"1": Vector2(1600,820), "2": Vector2(3600,820), "3": Vector2(5600,820), "4": Vector2(7600,820)},
+					"1": {"2": Vector2(1600,820), "1": Vector2(3600,820), "4": Vector2(5600,820), "3": Vector2(7600,820)},
+					"2": {"2": Vector2(1600,820), "4": Vector2(3600,820), "1": Vector2(5600,820), "3": Vector2(7600,820)},
+					"3": {"4": Vector2(1600,820), "2": Vector2(3600,820), "3": Vector2(5600,820), "1": Vector2(7600,820)},
+					"4": {"4": Vector2(1600,820), "3": Vector2(3600,820), "2": Vector2(5600,820), "1": Vector2(7600,820)},
+					"5": {"3": Vector2(1600,820), "4": Vector2(3600,820), "1": Vector2(5600,820), "2": Vector2(7600,820)},
+					"6": {"3": Vector2(1600,820), "1": Vector2(3600,820), "4": Vector2(5600,820), "2": Vector2(7600,820)},
+					"7": {"1": Vector2(1600,820), "3": Vector2(3600,820), "2": Vector2(5600,820), "4": Vector2(7600,820)}}
+var round_counter = 0
 var appendages = ["head", "shell", "legs", "leftArm", "rightArm"]
 var stats = ["acceleration", "resilience", "max_speed", "fire_rate", "projectile_speed", "luck"]
 var econ = ["gold", "stock1", "stock2", "stock3", "stock4"]
@@ -70,7 +70,7 @@ var end_items = []
 var race_started = false
 var start = false
 var tick_controller_ref
-var wins_needed_for_boss = 3
+var wins_needed_for_boss = 0
 var gameover = false
 
 var item_1
@@ -93,6 +93,7 @@ var boss_id
 var boss_name_tag = "Rabbit"
 var seed
 var round_result_signal
+var boss_or_reg = "reg"
 
 #currently not in use
 func reset_turtles():

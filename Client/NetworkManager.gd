@@ -142,6 +142,10 @@ func _on_message_received(type, message):
 		"name": local_player_name
 	}
 
+func leave():
+	room.leave()
+	get_tree().change_scene_to_file("res://Client/start_menu.tscn")
+
 func _exit_tree():
 	if local_server_pid != -1:
 		OS.kill(local_server_pid)

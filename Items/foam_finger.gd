@@ -35,6 +35,8 @@ func _ready():
 		return
 	
 	var peoples_champ = await get_player(stock_to_id[highest_stock_list[0]])
+	if peoples_champ == null:
+		return
 	peoples_champ.acceleration *= 2
 	peoples_champ.resilience *= 2
 	#peoples_champ.max_speed *= 2
@@ -43,9 +45,18 @@ func _ready():
 	#peoples_champ.luck *= 2
 
 func get_player(id):
-	while get_tree().get_nodes_in_group("players").size() < 4:
-		await get_tree().process_frame
-	var turtles = get_tree().get_nodes_in_group("players")
-	for turtle in turtles:
+	if Inventory.boss_or_reg == "boss":
+		while get_tree().get_nodes_in_group("players").size() < len(Inventory.id_list):
+			await get_tree().process_frame
+		var turtle = get_tree().get_nodes_in_group("players")
 		if turtle.id == id:
 			return turtle
+		else:
+			return null
+	else:
+		while get_tree().get_nodes_in_group("players").size() < len(Inventory.id_list):
+			await get_tree().process_frame
+		var turtles = get_tree().get_nodes_in_group("players")
+		for turtle in turtles:
+			if turtle.id == id:
+				return turtle

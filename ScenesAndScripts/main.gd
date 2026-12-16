@@ -14,6 +14,7 @@ var first_finish_time = 15
 var already_finished
 
 func _ready():
+	Inventory.boss_or_reg = "reg"
 	Inventory.race_complete = false
 	already_finished = false
 	Inventory.what_pos = {}

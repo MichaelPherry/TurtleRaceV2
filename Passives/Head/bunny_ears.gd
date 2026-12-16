@@ -9,7 +9,7 @@ func _ready():
 	
 func activate_effect():
 	user.head_active = true
-	user.go_asleep(1, self)
-	await Inventory.wait_ticks(user, 5)
+	user.go_asleep(2, self)
+	#await Inventory.wait_ticks(user, 5)
 	user.head_cooldown = user.head.cooldown
 	user.head_active = false

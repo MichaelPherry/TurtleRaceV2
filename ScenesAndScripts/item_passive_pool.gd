@@ -4,8 +4,8 @@ var appendages = ["arm", "head", "shell", "legs"]
 var all_buffs = ["ankle_weights", "barbell", "dumbell", "kettlebell", "punching_bag", "resistance_band"]
 var all_items = {
 	"arm": ["fissile_cannon", "bear_trap", "machine_gun", "boomerang", "eel", "foam_finger"],
-	"head": ["propreller", "bunny_ears", "dunce_hat", "m1_helmet", "kings_crown", "halo", "cyborg_eye", "hairline", "lightbulb"],
-	"shell": ["ammo_belt", "battery", "streaker_leaf", "suit", "angel_wings", "bikini", "chest_hair", "i'm_with_stupid"],
+	"head": ["propreller", "bunny_ears", "dunce_hat", "m1_helmet", "kings_crown", "halo", "cyborg_eye", "hairline", "lightbulb", "mohawk"],
+	"shell": ["ammo_belt", "battery", "streaker_leaf", "suit", "angel_wings", "bikini"],
 	"legs": ["rollerskates", "cinderblocks", "rocketboots", "dress_shoes"]
 }
 
@@ -24,8 +24,6 @@ func arm(item):
 	match item:
 		"fissile_cannon":
 			return load("res://Items/fissile_cannon.tres")
-		"mystery_item":
-			return load("res://Items/mystery_item.tres")
 		"bear_trap":
 			return load("res://Items/bear_trap.tres")
 		"machine_gun":

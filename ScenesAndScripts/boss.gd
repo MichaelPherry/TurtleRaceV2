@@ -13,6 +13,7 @@ var first_finish_time = 15
 var already_finished
 
 func _ready():
+	Inventory.boss_or_reg = "boss"
 	Inventory.race_complete = false
 	already_finished = false
 	#Inventory.what_pos = {}
@@ -92,6 +93,8 @@ func setting_up_results():
 		match int(turt.place):
 			1:
 				place_in_word = "first"
+				if turt.id != Inventory.boss_id:
+					Inventory.gameover = true
 			2:
 				place_in_word = "second"
 		var wanted_name_label = name_list.get_child(int(turt.place) - 1)

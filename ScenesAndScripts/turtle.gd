@@ -83,7 +83,7 @@ var prev_hit_count = 0
 var asleep
 var projectile_amt = 1
 var dodge_percent = 0
-var chest_hair = false
+var mohawk = false
 
 #Turtle properties
 var id
@@ -193,10 +193,10 @@ func tick(current_tick, tick_rate):
 		height = normal_height
 	else:
 		height = max_height
-	if chest_hair and hit_count != prev_hit_count:
-		max_speed -= shell_instance.speed_inc
-		shell_instance.speed_inc = hit_count * shell_instance.inc_amt
-		max_speed += shell_instance.speed_inc
+	if mohawk and hit_count != prev_hit_count:
+		max_speed -= head_instance.speed_inc
+		head_instance.speed_inc = hit_count * head_instance.inc_amt
+		max_speed += head_instance.speed_inc
 		prev_hit_count = hit_count
 
 
