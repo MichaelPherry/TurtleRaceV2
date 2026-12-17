@@ -5,7 +5,7 @@ extends Control
 @onready var lead_slider = $Panel/MarginContainer/VBoxContainer/HBoxContainer2/LeadVolumeSlider
 @onready var soundeffect_slider = $Panel/MarginContainer/VBoxContainer/HBoxContainer4/SoundEffectVolume
 
-var start_vol = 0
+var start_vol = 50
 
 func _ready():
 	master_slider.value = start_vol

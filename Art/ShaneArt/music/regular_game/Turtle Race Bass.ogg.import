@@ -12,7 +12,7 @@ dest_files=["res://.godot/imported/Turtle Race Bass.ogg-8f0b8a53eeb384f91f5641f7
 
 [params]
 
-loop=false
+loop=true
 loop_offset=0
 bpm=0
 beat_count=0

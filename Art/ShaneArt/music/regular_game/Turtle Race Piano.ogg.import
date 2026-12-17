@@ -12,7 +12,7 @@ dest_files=["res://.godot/imported/Turtle Race Piano.ogg-c203477ff432b281edd0702
 
 [params]
 
-loop=false
+loop=true
 loop_offset=0
 bpm=0
 beat_count=0

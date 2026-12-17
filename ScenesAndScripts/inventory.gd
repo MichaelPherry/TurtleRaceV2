@@ -70,7 +70,7 @@ var end_items = []
 var race_started = false
 var start = false
 var tick_controller_ref
-var wins_needed_for_boss = 0
+var wins_needed_for_boss = 3
 var gameover = false
 
 var item_1
