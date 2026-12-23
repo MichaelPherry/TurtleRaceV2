@@ -7,7 +7,7 @@
 [resource]
 script = ExtResource("1_o0vsc")
 name = "Bear Trap"
-description = "Arm: Throws a large trap infront of target dealing a lot of damage. Cooldown 6 seconds"
+description = "Arm: User throws a large trap infront of target dealing a lot of damage"
 price = 10
 body_part = "Arm"
 icon = ExtResource("1_8w8hu")

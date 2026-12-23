@@ -7,7 +7,7 @@
 [resource]
 script = ExtResource("1_earnn")
 name = "Fissile Cannon"
-description = "Arm: Fires heat seaking fish missiles. Cooldown 3 seconds"
+description = "Arm: User fires heat seaking fish missiles"
 price = 10
 body_part = "Arm"
 icon = ExtResource("1_ya18p")
@@ -18,5 +18,6 @@ active = false
 animation = false
 type = "Gun"
 stay_in_hand = true
+passive = false
 keywords = Array[int]([])
 metadata/_custom_type_script = "uid://cqkhn8ptyrps3"

@@ -1,8 +1,9 @@
 extends Node
 
-var accel_mult = 1.5
+var accel_mult = 2
+var max_speed_mult = 2
 var user
-var flight_time = 3
+var flight_time = 5
 var effect = true
 var orig_max_speed
 
@@ -14,10 +15,11 @@ func activate_effect():
 	orig_max_speed = user.max_speed
 	user.grounded = false
 	user.acceleration *= accel_mult
+	user.max_speed *= max_speed_mult
 	
 	await Inventory.wait_ticks(user, flight_time)
-	user.max_speed = orig_max_speed
-	user.acceleration /= 1.5
+	user.acceleration /= accel_mult
+	user.max_speed /= max_speed_mult
 	user.head_cooldown = user.head.cooldown
 	user.grounded = true
 	user.head_active = false

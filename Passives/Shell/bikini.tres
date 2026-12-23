@@ -7,7 +7,7 @@
 [resource]
 script = ExtResource("1_4bvlq")
 name = "Bikini"
-description = "10 % chance to dodge projectiles. Increases with luck"
+description = "Shell: 10 % chance to dodge projectiles. Increases with luck"
 price = 10
 icon = ExtResource("1_uklga")
 passive_scene = ExtResource("2_lnyi3")

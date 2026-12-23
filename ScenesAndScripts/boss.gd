@@ -36,7 +36,6 @@ func _process(delta):
 			return
 			
 func _on_finish_line_body_exited(body: Node2D) -> void:
-	pass # Replace with function body.
 	if body.is_in_group("not_finished"):
 		body.add_to_group("finished")
 		body.finished = true

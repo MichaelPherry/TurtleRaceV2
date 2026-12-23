@@ -117,17 +117,24 @@ func _ready():
 	add_to_group("racing")
 	add_to_group("not_finished")
 	animations.play("Emerging")
-
+	await animations.animation_finished
+	animations.play("Skipping")
 	
 func _process(delta):
-	animations.speed_scale = lerp(0.8, 2.0, clamp(current_speed / max_speed, 0.0, 1.0))
+	animations.speed_scale = lerp(0.8, 1.5, clamp(current_speed / max_speed, 0.0, 1.0))
 	global_position = global_position.lerp(sim_position, 0.25)
 
 func tick(current_tick, tick_rate):
 	if Inventory.race_started == false or Inventory.start == false:
 		return
-		
-	animations.play("Running")
+	
+	if finished == true:
+		animations.speed_scale = 1
+		animations.play("Skipping")
+		return
+	
+	if asleep == false and finished == false:
+		animations.play("Running")
 	if stamina_broken == true:
 		current_speed = 0
 		stamina_replenish()
@@ -276,6 +283,7 @@ func invin_frames(stamina_damage = 0, projectile_keywords = null):
 	invincible = true
 	hit = true
 	var temp_effects = rabbit_effects.duplicate()
+	var extra_hit_stun = false
 	if projectile_keywords != null:
 		projectile_keywords.append_array(temp_effects)
 	elif temp_effects.size() > 0:
@@ -288,6 +296,8 @@ func invin_frames(stamina_damage = 0, projectile_keywords = null):
 				stamina_damage *= 2
 			if word == "Divine":
 				resilience = resilience * 1.5
+			if word == "Stun":
+				extra_hit_stun = true
 
 	current_stamina -= stamina_damage
 	update_stamina_bar()
@@ -305,7 +315,22 @@ func invin_frames(stamina_damage = 0, projectile_keywords = null):
 	await get_tree().create_timer(0.1).timeout
 	animations.modulate = Color(1, 1, 1, 0.2)
 	await get_tree().create_timer(0.1).timeout
-	animations.modulate = Color(1, 1, 1, 1) 
+	animations.modulate = Color(1, 1, 1, 1)
+	if extra_hit_stun == true:
+		sprite.modulate = Color(1, 1, 1, 0.2)
+		await get_tree().create_timer(0.1).timeout
+		sprite.modulate = Color(1, 1, 1, 1) 
+		await get_tree().create_timer(0.1).timeout
+		sprite.modulate = Color(1, 1, 1, 0.2)
+		await get_tree().create_timer(0.1).timeout
+		sprite.modulate = Color(1, 1, 1, 0.2)
+		await get_tree().create_timer(0.1).timeout
+		sprite.modulate = Color(1, 1, 1, 1) 
+		await get_tree().create_timer(0.1).timeout
+		sprite.modulate = Color(1, 1, 1, 0.2)
+		await get_tree().create_timer(0.1).timeout
+		sprite.modulate = Color(1, 1, 1, 0.2)
+		await get_tree().create_timer(0.1).timeout
 	sim_position.y = sped
 	hit = false
 	await Inventory.wait_ticks(self, 0.2)
@@ -373,6 +398,11 @@ func stop_flying():
 func go_asleep(how_long, appendage = null):
 	asleep = true
 	kaput = true
+	animations.play("Go_Asleep")
+	await animations.animation_finished
+	animations.play("Sleeping")
 	await Inventory.wait_ticks(self, how_long)
+	animations.play("Wake_Up")
+	await animations.animation_finished
 	kaput = false
 	asleep = false

@@ -10,6 +10,13 @@ extends Node
 #			"legs" : null,
 #			"slot" : integer
 #		},
+#		"levels" : {
+#			"leftArm" : 1 - 3 //integer 1, 2 or 3
+#			"rightArm" : 1 - 3
+#			"head" : 1 - 3
+#			"shell" : 1 - 3
+#			"legs" : 1 - 3
+#		},
 #		"base_stats" : {
 #			"acceleration" : integer,
 #			"resilience" : percentage,
@@ -70,7 +77,7 @@ var end_items = []
 var race_started = false
 var start = false
 var tick_controller_ref
-var wins_needed_for_boss = 3
+var wins_needed_for_boss = 4
 var gameover = false
 
 var item_1
@@ -106,7 +113,7 @@ func reset_turtles():
 func set_turtles(turtles):
 	var server_keys = turtles.keys()
 	for id in server_keys:
-		for body_part in appendages:	
+		for body_part in appendages:
 			server_turtles.get_or_add(id, {}).get_or_add("items", {})[body_part] = turtles[id]["build"]["items"][body_part]
 		for stat in stats:
 			server_turtles.get_or_add(id, {}).get_or_add("base_stats", {})[stat] = turtles[id]["build"]["base_stats"][stat]

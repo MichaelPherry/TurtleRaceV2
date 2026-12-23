@@ -7,7 +7,7 @@
 [resource]
 script = ExtResource("1_6g3wr")
 name = "Eel"
-description = "Arm: Fires a slow eel that causes incresed stun on hit"
+description = "Arm: User fires a slow eel that causes incresed stun on hit"
 price = 10
 body_part = "Arm"
 icon = ExtResource("1_e24lb")
@@ -18,5 +18,6 @@ active = false
 animation = true
 type = ""
 stay_in_hand = true
+passive = false
 keywords = Array[int]([])
 metadata/_custom_type_script = "uid://cqkhn8ptyrps3"

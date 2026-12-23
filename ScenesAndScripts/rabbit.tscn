@@ -1,4 +1,4 @@
-[gd_scene load_steps=55 format=3 uid="uid://dy3irp0js1vpi"]
+[gd_scene load_steps=54 format=3 uid="uid://dy3irp0js1vpi"]
 
 [ext_resource type="Texture2D" uid="uid://dx41bojvdtg3u" path="res://Art/ShaneArt/Rabbit/Rabbit_Dig_transpar0001.png" id="1_0as0m"]
 [ext_resource type="Texture2D" uid="uid://wi3itc05qplf" path="res://Art/ShaneArt/Rabbit/Rabbit_transpar0001.png" id="1_2s644"]
@@ -32,7 +32,6 @@
 [ext_resource type="Texture2D" uid="uid://blu6nlvqs3p3u" path="res://Art/ShaneArt/Rabbit/Rabbit_Dance_2_transpar0002.png" id="29_dosgo"]
 [ext_resource type="Texture2D" uid="uid://bolq4d6tsgoph" path="res://Art/ShaneArt/Rabbit/Rabbit_Dance_2_transpar0003.png" id="30_t56q1"]
 [ext_resource type="Texture2D" uid="uid://7vaatn5bdax5" path="res://Art/ShaneArt/Rabbit/Rabbit_Dance_2_transpar0004.png" id="31_jyc77"]
-[ext_resource type="Texture2D" uid="uid://d3fmicy624d1h" path="res://Art/ShaneArt/Rabbit/Rabbit Sleep 20001.png" id="33_0jrh6"]
 [ext_resource type="Texture2D" uid="uid://cnposvfusmt3d" path="res://Art/ShaneArt/Rabbit/Rabbit Sleep 20002.png" id="34_2w0is"]
 [ext_resource type="Texture2D" uid="uid://bkwhvk165i3go" path="res://Art/ShaneArt/Rabbit/Rabbit Sleep 20003.png" id="35_ouvkx"]
 [ext_resource type="Texture2D" uid="uid://c6lx8xswprp5g" path="res://Art/ShaneArt/Rabbit/Rabbit Sleep 20004.png" id="36_dosgo"]
@@ -124,6 +123,20 @@ animations = [{
 }, {
 "frames": [{
 "duration": 1.0,
+"texture": ExtResource("34_2w0is")
+}, {
+"duration": 1.0,
+"texture": ExtResource("35_ouvkx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("36_dosgo")
+}],
+"loop": false,
+"name": &"Go_Asleep",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
 "texture": ExtResource("20_5ky5p")
 }, {
 "duration": 1.0,
@@ -175,18 +188,6 @@ animations = [{
 }, {
 "frames": [{
 "duration": 1.0,
-"texture": ExtResource("33_0jrh6")
-}, {
-"duration": 1.0,
-"texture": ExtResource("34_2w0is")
-}, {
-"duration": 1.0,
-"texture": ExtResource("35_ouvkx")
-}, {
-"duration": 1.0,
-"texture": ExtResource("36_dosgo")
-}, {
-"duration": 1.0,
 "texture": ExtResource("37_t56q1")
 }, {
 "duration": 1.0,
@@ -230,12 +231,23 @@ animations = [{
 }, {
 "duration": 1.0,
 "texture": ExtResource("51_eo0w7")
-}, {
-"duration": 1.0,
-"texture": ExtResource("52_u4h34")
 }],
 "loop": true,
 "name": &"Sleeping",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("51_eo0w7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("52_u4h34")
+}, {
+"duration": 1.0,
+"texture": ExtResource("34_2w0is")
+}],
+"loop": false,
+"name": &"Wake_Up",
 "speed": 10.0
 }]
 
@@ -249,7 +261,7 @@ script = ExtResource("1_wgiep")
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
 scale = Vector2(0.75, 0.75)
 sprite_frames = SubResource("SpriteFrames_hje50")
-animation = &"Digging"
+animation = &"Sleeping"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="."]
 visible = false

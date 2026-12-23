@@ -372,6 +372,14 @@ func invin_frames(stamina_damage = 0, projectile_keywords = null):
 		await get_tree().create_timer(0.1).timeout
 		sprite.modulate = Color(1, 1, 1, 0.2)
 		await get_tree().create_timer(0.1).timeout
+		sprite.modulate = Color(1, 1, 1, 0.2)
+		await get_tree().create_timer(0.1).timeout
+		sprite.modulate = Color(1, 1, 1, 1) 
+		await get_tree().create_timer(0.1).timeout
+		sprite.modulate = Color(1, 1, 1, 0.2)
+		await get_tree().create_timer(0.1).timeout
+		sprite.modulate = Color(1, 1, 1, 0.2)
+		await get_tree().create_timer(0.1).timeout
 	sprite.modulate = Color(1, 1, 1, 1) 
 	sim_position.y = sped
 	hit = false

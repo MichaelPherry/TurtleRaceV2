@@ -3,7 +3,7 @@ extends Node
 var user
 var effect = false
 var active = false
-var mult = 2
+var mult = 1.5
 var id
 
 func _ready():

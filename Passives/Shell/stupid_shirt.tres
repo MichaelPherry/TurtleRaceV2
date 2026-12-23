@@ -7,7 +7,7 @@
 [resource]
 script = ExtResource("1_w8fxh")
 name = "I'm with stupid"
-description = "The player with the most wins has their max speed cut to 3/4."
+description = "Shell: The player with the most wins has their max speed cut to 3/4."
 price = 10
 icon = ExtResource("1_5dfv6")
 passive_scene = ExtResource("2_7t2wl")

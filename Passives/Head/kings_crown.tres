@@ -7,7 +7,7 @@
 [resource]
 script = ExtResource("1_4j3se")
 name = "Kings Crown"
-description = "User's start is closer to the finish line"
+description = "Head: User starts closer to the finish line"
 price = 10
 icon = ExtResource("1_oy6b6")
 passive_scene = ExtResource("2_mb2ph")

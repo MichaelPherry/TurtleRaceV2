@@ -7,7 +7,7 @@
 [resource]
 script = ExtResource("1_sgyfv")
 name = "Hairline"
-description = "Head: Max speed of player is increased by double the amount of stocks owned"
+description = "Head: Users max speed is increased by double the amount of stocks owned"
 price = 10
 icon = ExtResource("1_n8cp3")
 passive_scene = ExtResource("2_x32b2")

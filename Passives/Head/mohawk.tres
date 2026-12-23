@@ -7,7 +7,7 @@
 [resource]
 script = ExtResource("3_g0t3w")
 name = "Mohawk"
-description = "Every hit taken increases the users max speed by 100"
+description = "Head: Every hit taken increases the users max speed by 100"
 price = 10
 icon = ExtResource("1_j16j7")
 passive_scene = ExtResource("2_cceya")

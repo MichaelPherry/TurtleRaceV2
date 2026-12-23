@@ -1,6 +1,7 @@
 extends Node2D
 var effect = false
 var user
+var inc_amt = 2
 
 var stock_vals = {
 	"stk1": 0,
@@ -37,8 +38,8 @@ func _ready():
 	var peoples_champ = await get_player(stock_to_id[highest_stock_list[0]])
 	if peoples_champ == null:
 		return
-	peoples_champ.acceleration *= 2
-	peoples_champ.resilience *= 2
+	peoples_champ.acceleration *= inc_amt
+	peoples_champ.resilience *= inc_amt
 	#peoples_champ.max_speed *= 2
 	#peoples_champ.fire_rate *= 2
 	#peoples_champ.projectile_speed *= 2

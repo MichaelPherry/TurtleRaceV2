@@ -7,7 +7,7 @@
 [resource]
 script = ExtResource("1_vbw5p")
 name = "Foam Finger"
-description = "Gives a 2x buff to acceleration and resilience to the player that has the most popular stock. If there is a tie, no player gets any buff."
+description = "Arm: Gives a 2x buff to acceleration and resilience to the player that has the most popular stock. If there is a tie, no player gets any buff."
 price = 10
 body_part = "Arm"
 icon = ExtResource("1_o8u0g")
